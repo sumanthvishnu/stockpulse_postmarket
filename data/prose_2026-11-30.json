@@ -1,0 +1,58 @@
+{
+ "headline": "Nifty jumped 2% as *FIIs bought and DIIs sold*",
+ "subline": "Banks led the climb while smallcaps trailed the frontline.",
+ "hero_text": "Midcap 150 rose 1.70% and Smallcap 250 rose 0.64%, both behind the Nifty's 2.12%. Breadth ran 1,586 to 1,170.",
+ "why_head": "Why the market jumped",
+ "why": [
+  {
+   "emoji": "🚀",
+   "title": "Nifty and Sensex both up 2%",
+   "desc": "The Nifty added 543.35 points and the Sensex rose 2.02%.",
+   "badge": "Nifty +543.35 pts"
+  },
+  {
+   "emoji": "🏦",
+   "title": "ICICI Bank hit a 52 week high",
+   "desc": "ICICI Bank rose 5.75% and Bank Nifty gained 2.77%.",
+   "badge": "ICICI Bank +5.75%"
+  },
+  {
+   "emoji": "💹",
+   "title": "FIIs bought while DIIs sold",
+   "desc": "FIIs added Rs 6,305.37 Cr in cash. DIIs sold Rs 2,305.55 Cr.",
+   "badge": "FII +6,305.37 Cr"
+  },
+  {
+   "emoji": "🧘",
+   "title": "India VIX slipped to 16.16",
+   "desc": "VIX fell 2.36% and stayed inside its 20 session range.",
+   "badge": "VIX 16.16"
+  }
+ ],
+ "sector_reasons": {
+  "Bank": "ICICI Bank's jump led the lenders",
+  "Realty": "Joined the banks near the top",
+  "PSU Bank": "Rose in step with private banks",
+  "Media": "Stayed red as the rally skipped it",
+  "Consumer Durables": "Slipped as the bid passed it by",
+  "Oil & Gas": "Barely rose as Brent fell 6.52%"
+ },
+ "bonus_title": "THE FLOWS",
+ "bonus_text": "FIIs bought Rs 6,305.37 Cr in cash while DIIs sold Rs 2,305.55 Cr. Foreign money did the lifting.",
+ "movers_note_gainers": "ICICI Bank led at 5.75%. NTPC and Power Grid added two power names.",
+ "movers_note_losers": "TECHM's 47.6% drop is the 1:1 bonus ex date adjustment, not a real fall. Tata Consumer fell 3.71%.",
+ "watch_text": "The Nifty weekly expiry falls tomorrow. Open interest sits at 26,500 calls and 25,800 puts around the 26,150 close.",
+ "lessons": [
+  "The frontline outran the tail. Midcaps and smallcaps both rose less than the Nifty.",
+  "Lenders drove the move. Private and PSU banks climbed together.",
+  "The two money pools split. Foreign cash came in while domestic funds sold.",
+  "One pocket lagged the rest. Media trailed while Bank led."
+ ],
+ "alert_title": "Expiry day",
+ "alert_text": "The Nifty weekly expiry lands tomorrow, Tuesday 1 December. Euro zone flash CPI prints at 19:30 IST.",
+ "cta_headline": "A 2% jump, split flows. *Save it for Tuesday*.",
+ "cta_sub": "Full wrap every evening. Tuesday 1 December opens on expiry day.",
+ "next_text": "Tuesday 1 December brings the Nifty weekly expiry. Max pain sits at 25,900 against the 26,150 close.",
+ "caption_a": "Nifty jumped 2.12% to 26,150.55 and ICICI Bank hit a 52 week high.\n\nBank Nifty rose 2.77%. FIIs bought Rs 6,305.37 Cr in cash while DIIs sold Rs 2,305.55 Cr.\n\nWatch: the Nifty weekly expiry falls on Tuesday.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n\n#Nifty #IndianStockMarket #BankNifty #FII #ICICIBank",
+ "caption_b": "FIIs bought Rs 6,305.37 Cr while DIIs sold Rs 2,305.55 Cr. The pools split.\n\nAdvances beat declines 1,586 to 1,170. Nifty PCR closed at 1.27.\n\nWatch: expiry on Tuesday 1 December, max pain near 25,900.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n\n#Nifty #IndianStockMarket #FIIs #Sensex #MarketWrap"
+}
