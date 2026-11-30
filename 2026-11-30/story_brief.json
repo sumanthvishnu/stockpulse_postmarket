@@ -1,0 +1,40 @@
+{
+ "one_liner": "Nifty 50 surged 2.12% amid broad-based buying and reduced volatility.",
+ "mood": "risk-on",
+ "drivers": [
+  {
+   "emoji": "📈",
+   "title": "Broad Market Rally",
+   "detail": "Nifty 50 and Sensex gained over 2%.",
+   "stat": "Nifty 50 up 543.35 points"
+  },
+  {
+   "emoji": "🏦",
+   "title": "Banking Sector Surge",
+   "detail": "ICICI Bank hit a new 52-week high.",
+   "stat": "ICICI Bank up 5.75%"
+  },
+  {
+   "emoji": "💹",
+   "title": "FII Inflows",
+   "detail": "FIIs were net buyers in the cash market.",
+   "stat": "FII net inflow Rs 6,305.37 Cr"
+  },
+  {
+   "emoji": "📉",
+   "title": "Volatility Drop",
+   "detail": "India VIX decreased by 2.36%.",
+   "stat": "India VIX at 16.16"
+  }
+ ],
+ "flows_line": "FIIs were net buyers with Rs 6,305.37 Cr, while DIIs were net sellers with Rs 2,305.55 Cr.",
+ "watch_next": "Tomorrow's focus: Nifty 50 weekly options expiry and economic data releases.",
+ "week_pct": 1.36,
+ "lesson_seeds": [
+  "Broad-based buying can drive significant index gains.",
+  "Banking sector strength often boosts overall market sentiment.",
+  "FII inflows can signal positive foreign investor sentiment.",
+  "Decreased volatility may indicate market stability."
+ ],
+ "source": "llm"
+}
