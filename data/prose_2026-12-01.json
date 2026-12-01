@@ -1,0 +1,58 @@
+{
+ "headline": "Large caps slid while *smallcaps pushed up*",
+ "subline": "Advancers beat decliners 1,712 to 1,041 even as the Nifty slipped.",
+ "hero_text": "Smallcap 250 rose 0.87% while the Nifty fell 0.98%. FIIs bought Rs 604.06 Cr as DIIs sold Rs 119.36 Cr.",
+ "why_head": "Why large caps slipped",
+ "why": [
+  {
+   "emoji": "🔻",
+   "title": "Frontline names did the damage",
+   "desc": "32 of 50 Nifty stocks fell, led by Bajaj Auto and Power Grid.",
+   "badge": "32 of 50 fell"
+  },
+  {
+   "emoji": "📊",
+   "title": "More stocks rose than fell",
+   "desc": "Advancers outnumbered decliners across the market, and Smallcap 250 gained.",
+   "badge": "A/D 1.645"
+  },
+  {
+   "emoji": "🚗",
+   "title": "Auto lagged",
+   "desc": "Deepest loss, closed -1.96%.",
+   "badge": "Auto -1.96%"
+  },
+  {
+   "emoji": "🚗",
+   "title": "Autos and PSU banks dragged",
+   "desc": "Auto fell 1.96%, PSU Bank 1.26%. No single catalyst was named.",
+   "badge": "Auto -1.96%"
+  }
+ ],
+ "sector_reasons": {
+  "Consumer Durables": "Bucked the tape with a firm bid",
+  "Media": "Held a bid while most sectors fell",
+  "FMCG": "Flat as staples barely moved",
+  "Auto": "Bajaj Auto and TVS Motor sold off",
+  "Realty": "Opened at its high, then sold off",
+  "PSU Bank": "Fell harder than Bank Nifty"
+ },
+ "bonus_title": "THE FLOWS",
+ "bonus_text": "FIIs bought Rs 604.06 Cr in cash while DIIs sold Rs 119.36 Cr. Foreign money leaned in as domestic funds stepped back.",
+ "movers_note_gainers": "TMPV led at 3.45%. BEL, Tata Consumer and Kotak Bank followed.",
+ "movers_note_losers": "Bajaj Auto and Power Grid led the losers.",
+ "watch_text": "Nifty closed at 25,893, near the 25,900 strike. The heaviest call OI sat at 26,000.",
+ "lessons": [
+  "Breadth beat the index. Advancers outnumbered decliners even as the Nifty fell.",
+  "The broader market split. Smallcaps rose while midcaps slipped with the frontline.",
+  "Large caps carried the loss. 32 of 50 Nifty names fell while the wider tape held up.",
+  "Sectors told different stories. Durables and media rose while autos and realty fell."
+ ],
+ "alert_title": "Next up",
+ "alert_text": "ECB President Lagarde speaks at 18:10 IST tomorrow, after the Indian close.",
+ "cta_headline": "Large caps fell, breadth held. *See you Wednesday*.",
+ "cta_sub": "The next close lands Wednesday 2 December. Lagarde speaks at 18:10 IST.",
+ "next_text": "Next bell is Wednesday. Nifty expiry lands Tuesday.",
+ "caption_a": "Nifty fell 0.98% to 25,893 but more stocks rose than fell.\nAdvances 1,712, declines 1,041. Smallcap 250 gained 0.87%.\nFIIs bought Rs 604.06 Cr while DIIs sold Rs 119.36 Cr.\nWatch: Lagarde speaks at 18:10 IST on Wednesday.\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #FII #SmallCap #StockMarket",
+ "caption_b": "Auto fell 1.96% and realty 1.67% while consumer durables rose 1.10%.\n32 of 50 Nifty names closed lower. India VIX eased to 15.77.\nWatch: 26,000 holds the heaviest call OI, 25,900 is max pain.\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyAuto #IndiaVIX #MarketWrap"
+}
