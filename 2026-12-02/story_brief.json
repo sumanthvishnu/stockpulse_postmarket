@@ -1,0 +1,40 @@
+{
+ "one_liner": "Nifty 50 falls 0.86% amid broad-based market decline.",
+ "mood": "risk-off",
+ "drivers": [
+  {
+   "emoji": "💻",
+   "title": "IT Sector Slump",
+   "detail": "Nifty IT fell by 2.24%, dragging the market down.",
+   "stat": "-746.5 pts"
+  },
+  {
+   "emoji": "🛒",
+   "title": "FMCG Weakness",
+   "detail": "Nifty FMCG dropped 1.45%, contributing to market decline.",
+   "stat": "-721.65 pts"
+  },
+  {
+   "emoji": "📉",
+   "title": "Volatility Spike",
+   "detail": "India VIX rose to 16.1, indicating increased volatility.",
+   "stat": "2.04% rise"
+  },
+  {
+   "emoji": "❓",
+   "title": "No Clear Catalyst",
+   "detail": "Market decline lacked a single identifiable catalyst.",
+   "stat": "No corporate actions"
+  }
+ ],
+ "flows_line": "FIIs and DIIs were net buyers in the cash segment.",
+ "watch_next": "Watch ECB President Lagarde's speech and ISM Services PMI data tomorrow.",
+ "week_pct": -0.58,
+ "lesson_seeds": [
+  "IT sector's performance can significantly impact Nifty.",
+  "FMCG sector's weakness can drag market sentiment.",
+  "Volatility indicators like India VIX are crucial for market mood.",
+  "Market declines can occur without a clear catalyst."
+ ],
+ "source": "llm"
+}
