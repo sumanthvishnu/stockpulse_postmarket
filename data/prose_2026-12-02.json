@@ -1,0 +1,58 @@
+{
+ "headline": "Money came in, yet *IT and FMCG led the slide*",
+ "subline": "FIIs and DIIs both bought cash. IT and staples still dragged the index.",
+ "hero_text": "The Nifty closed at 25,670. IT and FMCG led the slide while FIIs and DIIs both added cash.",
+ "why_head": "Why the Nifty slipped",
+ "why": [
+  {
+   "emoji": "💻",
+   "title": "IT dragged the index",
+   "desc": "Nifty IT lost 746.5 points, with TCS down 3.92% and HCLTech down 2.69%.",
+   "badge": "IT -2.24%"
+  },
+  {
+   "emoji": "🧴",
+   "title": "Staples lost their footing",
+   "desc": "Nifty FMCG gave up 721.65 points as defensives offered no cover.",
+   "badge": "FMCG -1.45%"
+  },
+  {
+   "emoji": "🌡️",
+   "title": "Fear edged higher",
+   "desc": "India VIX rose to 16.1 but stayed inside its 20 session range.",
+   "badge": "VIX 16.1"
+  },
+  {
+   "emoji": "🔍",
+   "title": "No single trigger behind it",
+   "desc": "No corporate action pinned the fall. Decliners simply outnumbered advancers.",
+   "badge": "A/D 1,855 to 898"
+  }
+ ],
+ "sector_reasons": {
+  "Auto": "Held flat as Bajaj Auto edged up",
+  "Pharma": "Flat as the defensive pocket held",
+  "Healthcare": "Flat with Max Healthcare up 1.28%",
+  "IT": "Weakest sector as TCS fell 3.92%",
+  "FMCG": "Staples sagged as defensives lost their bid",
+  "Oil & Gas": "Fell deeper than the Nifty itself"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "898 stocks rose and 1,855 fell. Inside the Nifty 50, 10 names rose and 39 fell.",
+ "movers_note_gainers": "Trent led at 3.76%. Adani Ports, Max Healthcare and Hindalco followed.",
+ "movers_note_losers": "TCS fell 3.92%. HCLTech joined it from IT in the bottom four.",
+ "watch_text": "Nifty max pain sits at 25,700 with the heaviest put OI at 25,000. Lagarde speaks Thursday evening.",
+ "lessons": [
+  "Cash inflows did not hold the index. Heavy buying met a market that still fell.",
+  "Two heavyweights set the tone. TCS and HCLTech both sat in the bottom four of the Nifty.",
+  "Defensives gave no cover. FMCG fell alongside IT while pharma and healthcare stayed flat.",
+  "Fear edged up without a trigger. VIX stayed inside its 20 session range."
+ ],
+ "alert_title": "Next up Thursday",
+ "alert_text": "ECB President Lagarde speaks at 18:30 IST. ISM Services PMI prints at 00:30 IST, forecast 54.6.",
+ "cta_headline": "Cash came in, the tape fell. *Save it for Thursday*.",
+ "cta_sub": "Next bell is Thursday 3 December. Full wrap every evening.",
+ "next_text": "Thursday 3 December opens after a 2 to 1 decline count. The Nifty weekly expiry lands Tuesday 8 December.",
+ "caption_a": "Both FIIs and DIIs added cash, yet the Nifty fell 0.86% to 25,670.\nFII net Rs 1,288.4 Cr, DII net Rs 2,268.03 Cr. Decliners beat advancers 1,855 to 898.\nNifty IT fell 2.24% and FMCG 1.45%.\nWatch: Lagarde speaks and the ISM Services PMI lands around Thursday's session.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyIT #NiftyFMCG #FII",
+ "caption_b": "TCS fell 3.92% and pulled Nifty IT down 2.24%.\nOnly 10 of 50 Nifty names rose. India VIX rose to 16.1.\nNo single catalyst showed up in the data.\nWatch: Nifty max pain at 25,700, heaviest put OI at 25,000.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #Sensex #NiftyIT #IndiaVIX"
+}
