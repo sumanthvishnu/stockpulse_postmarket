@@ -1,0 +1,58 @@
+{
+ "headline": "Nifty barely moved while *pharma and banks pulled apart*",
+ "subline": "Pharma and healthcare rose. PSU banks fell 1.76%. Fear cooled.",
+ "hero_text": "Nifty 50 closed at 25,648.50 after a third straight dip. Pharma gains offset the losses in banks and IT.",
+ "why_head": "Why the tape split",
+ "why": [
+  {
+   "emoji": "💊",
+   "title": "Pharma led the bid",
+   "desc": "Nifty Pharma rose 0.94%. Max Healthcare led the Nifty at 5.92%.",
+   "badge": "Pharma +0.94%"
+  },
+  {
+   "emoji": "🧊",
+   "title": "VIX sank near its range floor",
+   "desc": "India VIX fell to 15.31, close to its 20 session low of 15.19.",
+   "badge": "VIX 15.31"
+  },
+  {
+   "emoji": "💰",
+   "title": "FIIs sold, DIIs barely bought",
+   "desc": "FIIs sold Rs 1,096.08 Cr net. DIIs bought only Rs 18.03 Cr.",
+   "badge": "FII -1,096.08 Cr"
+  },
+  {
+   "emoji": "⚖️",
+   "title": "Smallcaps held up better",
+   "desc": "Smallcap 250 rose 0.20% and Midcap 150 rose 0.04% as the Nifty dipped.",
+   "badge": "Smallcap250 +0.20%"
+  }
+ ],
+ "sector_reasons": {
+  "Healthcare": "Max Healthcare and Apollo led the gains",
+  "Pharma": "Dr Reddy's and Cipla joined the bid",
+  "Media": "Held a firm bid while the tape stalled",
+  "PSU Bank": "Weakest sector as SBIN slid 1.54%",
+  "Bank": "SBIN's slide dragged lenders lower",
+  "IT": "Slide deepened to 3.26% on the week"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "1,245 stocks rose and 1,495 fell. Inside the Nifty 50, 23 names rose and 27 fell.",
+ "movers_note_gainers": "Max Healthcare led at 5.92%. Apollo and Dr Reddy's made three health names.",
+ "movers_note_losers": "Grasim fell 2.38%. HDFC Life and SBIN followed.",
+ "watch_text": "US payrolls land at 23:00 IST Friday. Nifty sits near the 25,700 max pain, with put OI peaking at 25,000.",
+ "lessons": [
+  "Breadth was only slightly negative. The decline was narrow.",
+  "Public sector lenders fell hardest. PSU Bank fell more than twice as much as Bank Nifty.",
+  "Calm came without buying. Fear cooled even as foreign cash left the market.",
+  "Breadth tilted soft. 27 of 50 Nifty names fell, yet the index lost only a sliver."
+ ],
+ "alert_title": "Jobs data after the bell",
+ "alert_text": "US Non-Farm Employment lands Friday at 23:00 IST, after the close. Forecast is 92K against 165K before.",
+ "cta_headline": "Pharma up, banks down. *Friday opens next*.",
+ "cta_sub": "Next bell is Friday 4 December. US jobs data follows the close.",
+ "next_text": "Next bell is Friday. Nifty expiry lands Tuesday.",
+ "caption_a": "Nifty barely moved, but the tape split in two.\nPharma rose 0.94% while PSU Banks fell 1.76%.\nFIIs sold Rs 1,096.08 Cr in cash. DIIs bought just Rs 18.03 Cr.\nWatch: US Non-Farm Employment lands Friday at 23:00 IST.\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyPharma #BankNifty #StockMarket",
+ "caption_b": "Fear cooled while the index slipped a third day running.\nNifty closed at 25,648.50. Smallcap 250 rose 0.20%.\nBreadth ran 1,245 up to 1,495 down.\nWatch: Nifty near 25,700 max pain, put OI peak at 25,000.\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #FII #IndiaVIX #MarketWrap"
+}
