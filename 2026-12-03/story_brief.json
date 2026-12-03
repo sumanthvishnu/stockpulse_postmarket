@@ -1,0 +1,40 @@
+{
+ "one_liner": "Markets closed mixed with Nifty 50 slightly down at 25,648.50.",
+ "mood": "mixed",
+ "drivers": [
+  {
+   "emoji": "💊",
+   "title": "Pharma Surge",
+   "detail": "Nifty Pharma rose by 0.94%.",
+   "stat": "278.2 pts"
+  },
+  {
+   "emoji": "📉",
+   "title": "Volatility Drop",
+   "detail": "India VIX fell by 4.86%.",
+   "stat": "15.31"
+  },
+  {
+   "emoji": "💰",
+   "title": "FII Outflows",
+   "detail": "FIIs were net sellers with Rs 1,096.08 Cr outflow.",
+   "stat": "-1096.08 Cr"
+  },
+  {
+   "emoji": "📊",
+   "title": "Mixed Indices",
+   "detail": "Nifty Midcap 150 gained 0.04%, Smallcap 250 up 0.20%.",
+   "stat": "0.20%"
+  }
+ ],
+ "flows_line": "FIIs were net sellers at Rs 1,096.08 Cr, DIIs net buyers at Rs 18.03 Cr.",
+ "watch_next": "Watch for US Non-Farm Employment data at 23:00 IST tomorrow.",
+ "week_pct": -0.91,
+ "lesson_seeds": [
+  "Pharma sector showed resilience with strong gains.",
+  "Volatility decreased significantly, indicating calmer markets.",
+  "FII outflows suggest caution among foreign investors.",
+  "Broader market indices performed better than Nifty 50."
+ ],
+ "source": "llm"
+}
