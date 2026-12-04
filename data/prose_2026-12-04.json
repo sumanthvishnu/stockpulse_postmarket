@@ -1,0 +1,58 @@
+{
+ "headline": "The week ended green on *banks and IT, not breadth*",
+ "subline": "Nifty rose 0.36% on the week, but Friday's breadth was soft.",
+ "hero_text": "Nifty gained 0.36% on the week. Friday added 0.20% as FIIs sold Rs 456.31 Cr and DIIs bought Rs 743.19 Cr.",
+ "why_head": "Why the week closed green",
+ "why": [
+  {
+   "emoji": "💻",
+   "title": "HCLTech led an IT rebound",
+   "desc": "HCLTech jumped and pulled the rest of IT up with it.",
+   "badge": "HCLTech +4.37%"
+  },
+  {
+   "emoji": "🏦",
+   "title": "Banks pushed to new highs",
+   "desc": "Axis Bank and Kotak Bank hit fresh highs as lenders climbed.",
+   "badge": "Bank Nifty +1.33%"
+  },
+  {
+   "emoji": "😌",
+   "title": "Fear slid to a 20 session low",
+   "desc": "India VIX closed at the floor of its recent range.",
+   "badge": "VIX 15.06"
+  },
+  {
+   "emoji": "❓",
+   "title": "No clear trigger for movers",
+   "desc": "No catalyst surfaced for the top movers. Breadth stayed soft.",
+   "badge": "A/D 0.76"
+  }
+ ],
+ "sector_reasons": {
+  "Pharma": "Led the week even after a soft Friday",
+  "Private Bank": "Axis and Kotak hit new highs",
+  "Healthcare": "Week gain held, Max Healthcare slipped Friday",
+  "Consumer Durables": "Gave up the most ground, down on both counts",
+  "Infra": "Weighed down by a weak cement pack",
+  "Oil & Gas": "Bounced Friday but stayed lower on the week"
+ },
+ "bonus_title": "THE FLOWS",
+ "bonus_text": "FIIs sold Rs 456.31 Cr while DIIs bought Rs 743.19 Cr. Domestic money absorbed the foreign exit.",
+ "movers_note_gainers": "IT and banks filled the board. HCLTech set the pace, with Axis, Kotak and TechM behind.",
+ "movers_note_losers": "Bajaj Finance and Bajaj Finserv both fell. UltraTech was the weakest of the four.",
+ "watch_text": "Monday brings Kaynes into the F&O ban list. Nifty max pain at 25,700 frames the open.",
+ "lessons": [
+  "A narrow lift. Banks and IT outweighed 31 falling Nifty names.",
+  "Calm sat beside soft breadth. Fear hit a 20 session low while decliners outnumbered advancers.",
+  "The floor came from home. Domestic buying outweighed the foreign selling.",
+  "The week rotated. Pharma and private banks gained near 3% while durables and infra slid."
+ ],
+ "alert_title": "Next up on Monday",
+ "alert_text": "The Nifty weekly expiry falls on Tuesday 8 December. Monday opens the new week.",
+ "cta_headline": "Banks held the index up. *Save it for Monday*.",
+ "cta_sub": "Foreign selling met domestic buying. Next bell is Monday 7 December.",
+ "next_text": "Monday 7 December opens the new week. Kaynes enters the F&O ban and Tuesday brings weekly expiry.",
+ "caption_a": "Nifty closed higher while more stocks fell than rose. 1,559 decliners to 1,190 advancers.\nBanks carried it. Bank Nifty gained 1.33% and Nifty IT 1.94%.\nOn the week, Nifty rose 0.36%.\nWatch: Kaynes enters the F&O ban on Monday.\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #BankNifty #NiftyIT #WeeklyWrap",
+ "caption_b": "Fear ended the week at a 20 session low. India VIX closed at 15.06, down 9% on the week.\nFIIs sold Rs 456.31 Cr while DIIs bought Rs 743.19 Cr. Nifty closed at 25,698.9.\nPharma and private banks led the week near 3%.\nWatch: the Nifty weekly expiry falls on Tuesday 8 December.\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyPharma #IndiaVIX #FII"
+}
