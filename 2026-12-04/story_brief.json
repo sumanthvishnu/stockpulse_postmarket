@@ -1,0 +1,40 @@
+{
+ "one_liner": "Nifty 50 edges up 0.20% amid mixed market performance.",
+ "mood": "mixed",
+ "drivers": [
+  {
+   "emoji": "💻",
+   "title": "IT Sector Gains",
+   "detail": "HCL Tech led the IT sector rally.",
+   "stat": "1.94% gain in Nifty IT"
+  },
+  {
+   "emoji": "🏦",
+   "title": "Banking Boost",
+   "detail": "Axis Bank and Kotak Bank hit new highs.",
+   "stat": "1.33% gain in Nifty Bank"
+  },
+  {
+   "emoji": "📉",
+   "title": "Volatility Drops",
+   "detail": "India VIX decreased, indicating reduced volatility.",
+   "stat": "-1.65% change in India VIX"
+  },
+  {
+   "emoji": "❓",
+   "title": "No Major Catalysts",
+   "detail": "No significant corporate actions identified.",
+   "stat": "No identifiable catalyst for top movers"
+  }
+ ],
+ "flows_line": "FIIs net sold Rs 456.31 Cr; DIIs net bought Rs 743.19 Cr.",
+ "watch_next": "Watch for F&O ban impacts on Monday, 07 December 2026.",
+ "week_pct": 0.36,
+ "lesson_seeds": [
+  "IT and banking sectors drove market gains.",
+  "Market breadth was negative despite index gains.",
+  "Volatility decreased, reflecting market stability.",
+  "Lack of identifiable catalysts for top movers."
+ ],
+ "source": "llm"
+}
