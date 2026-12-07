@@ -1,0 +1,58 @@
+{
+ "headline": "42 of 50 Nifty stocks rose, but *the wider tape split*",
+ "subline": "IT jumped 4.62% while banks barely moved and realty fell.",
+ "hero_text": "Nifty closed at 25,921.20, up 0.87%. IT did the heavy lifting while the wider market tilted only slightly higher.",
+ "why_head": "Why IT lifted the Nifty",
+ "why": [
+  {
+   "emoji": "💻",
+   "title": "IT names surged together",
+   "desc": "TechM, HCLTech, TCS and Infosys all rose more than 4 percent.",
+   "badge": "Nifty IT +4.62%"
+  },
+  {
+   "emoji": "💊",
+   "title": "Pharma added a second lift",
+   "desc": "Dr Reddy's rose 3.86% as the sector firmed.",
+   "badge": "Pharma +1.67%"
+  },
+  {
+   "emoji": "🏭",
+   "title": "Metals joined the bid",
+   "desc": "Metal stocks edged higher alongside IT and pharma.",
+   "badge": "Metal +1.49%"
+  },
+  {
+   "emoji": "🏗️",
+   "title": "Realty broke from the pack",
+   "desc": "Lodha fell 3.52% as the sector sold off.",
+   "badge": "Realty -2.08%"
+  }
+ ],
+ "sector_reasons": {
+  "IT": "TechM, HCLTech, TCS and Infosys all jumped",
+  "Pharma": "Dr Reddy's led a firm health bid",
+  "Consumer Durables": "Rose with the frontline bid",
+  "Realty": "Lodha's 3.52% fall weighed on the group",
+  "Private Bank": "ICICI Bank and Kotak Bank dragged",
+  "Media": "Flat as the bid skipped the space"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "1,423 stocks rose and 1,344 fell. Inside the Nifty, 42 of 50 names rose, so the lift was thinner below the index.",
+ "movers_note_gainers": "TechM led at 5.38%. HCLTech, TCS and Infosys made it an all IT board.",
+ "movers_note_losers": "Kotak Bank fell 1.42%. Losses stayed small, none past 1.5%.",
+ "watch_text": "PCR at 1.29 leaned toward puts. Expiry tomorrow tests whether the 25,700 put wall holds.",
+ "lessons": [
+  "One sector set the tone. IT alone outweighed soft private banks and realty.",
+  "The frontline ran ahead of the tape. 42 of 50 Nifty names rose, far above the market's split.",
+  "Both money pools bought. Domestic funds outspent foreign ones by a wide margin.",
+  "A green day did not erase the week. The Nifty still ended the five session span lower."
+ ],
+ "alert_title": "Expiry day next",
+ "alert_text": "Nifty weekly expiry falls on Tuesday 8 December. Max pain sits at 25,800 against a close of 25,921.",
+ "cta_headline": "IT carried the day. *Expiry is next*.",
+ "cta_sub": "Weekly expiry arrives with the Tuesday open. Full wrap follows that evening.",
+ "next_text": "Tuesday 8 December is weekly expiry. Call OI peaks at 26,000, just above the close.",
+ "caption_a": "IT jumped 4.62% and carried the Nifty to 25,921, up 0.87%.\n\n42 of 50 Nifty stocks rose, yet the full market split 1,423 up to 1,344 down.\nRealty fell 2.08% against the pack.\n\nWatch: Nifty weekly expiry on Tuesday.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n\n#Nifty #IndianStockMarket #NiftyIT #Sensex #StockMarket",
+ "caption_b": "Both money pools bought on Monday. DIIs put in Rs 3,344.6 Cr and FIIs Rs 683.64 Cr.\n\nPharma rose 1.67% and metals 1.49%. Private banks slipped 0.12%.\nNifty PCR sits at 1.29, max pain 25,800.\n\nWatch: the 26,000 call wall into Tuesday's expiry.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n\n#Nifty #IndianStockMarket #NiftyPharma #FII #MarketWrap"
+}
