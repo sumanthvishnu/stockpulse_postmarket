@@ -1,0 +1,40 @@
+{
+ "one_liner": "Nifty 50 rises 0.87% led by IT sector gains.",
+ "mood": "risk-on",
+ "drivers": [
+  {
+   "emoji": "💻",
+   "title": "IT Sector Surge",
+   "detail": "IT sector led gains with TCS, Infosys, HCL Tech.",
+   "stat": "+4.62% Nifty IT"
+  },
+  {
+   "emoji": "💊",
+   "title": "Pharma Boost",
+   "detail": "Pharma sector showed strong performance.",
+   "stat": "+1.67% Nifty Pharma"
+  },
+  {
+   "emoji": "🛢️",
+   "title": "Metal Gains",
+   "detail": "Metal sector saw a positive move.",
+   "stat": "+1.49% Nifty Metal"
+  },
+  {
+   "emoji": "📉",
+   "title": "Realty Decline",
+   "detail": "Realty sector faced a downturn.",
+   "stat": "-2.08% Nifty Realty"
+  }
+ ],
+ "flows_line": "FIIs bought Rs 683.64 Cr; DIIs bought Rs 3,344.6 Cr.",
+ "watch_next": "Watch for Nifty 50 weekly expiry impacts tomorrow.",
+ "week_pct": -0.88,
+ "lesson_seeds": [
+  "IT sector can drive market gains significantly.",
+  "Pharma remains a strong performer amid broader gains.",
+  "Sectoral performance can vary widely on the same day.",
+  "Institutional flows can support market sentiment."
+ ],
+ "source": "llm"
+}
