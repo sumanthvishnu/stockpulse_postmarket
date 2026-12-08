@@ -1,0 +1,58 @@
+{
+ "headline": "Foreign selling met a wall as *Nifty held flat*",
+ "subline": "Domestic funds absorbed the foreign exit and kept the Nifty near 25,935.",
+ "hero_text": "FIIs sold Rs 10,230.39 Cr and DIIs bought Rs 14,879.4 Cr. The Nifty ended 0.05% higher at 25,935.35.",
+ "why_head": "Why the Nifty stood still",
+ "why": [
+  {
+   "emoji": "🏠",
+   "title": "Durables, realty and autos led",
+   "desc": "Rate sensitive and consumer pockets rose while media lagged.",
+   "badge": "Auto +1.02%"
+  },
+  {
+   "emoji": "💸",
+   "title": "Foreign investors kept exiting",
+   "desc": "FIIs continued selling in the cash market through the session.",
+   "badge": "FII -Rs 10,230.39 Cr"
+  },
+  {
+   "emoji": "📡",
+   "title": "Media lagged",
+   "desc": "Deepest loss, closed -0.98%.",
+   "badge": "Media -0.98%"
+  },
+  {
+   "emoji": "🇺🇸",
+   "title": "US indices ticked higher",
+   "desc": "Wall Street posted modest gains, a mixed cue for Dalal Street.",
+   "badge": "S&P 500 +0.17%"
+  }
+ ],
+ "sector_reasons": {
+  "Consumer Durables": "Led the tape on a broad durables bid",
+  "Realty": "Ran up alongside durables",
+  "Auto": "Held a steady bid all session",
+  "Media": "Media names lost ground through the day",
+  "PSU Bank": "State lenders gave back ground",
+  "Private Bank": "Axis Bank fell 1.86% and capped the group"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "1,447 stocks advanced and 1,305 declined. Inside the Nifty 50, 28 rose and 22 fell.",
+ "movers_note_gainers": "Titan's 3.43% jump set the pace, with HCLTech close behind.",
+ "movers_note_losers": "BEL slid 2.77%, the only name here to lose more than 2%.",
+ "watch_text": "Watch if FII selling continues once the FOMC decision lands at 04:30 IST Wednesday. Domestic funds covered Tuesday.",
+ "lessons": [
+  "A flat close hid a heavy tug of war. The domestic bid was bigger than the foreign exit.",
+  "Banks lagged the rest. Both PSU and private lenders ended lower while autos rose.",
+  "Breadth was only mildly positive. Advancers beat decliners by a thin margin.",
+  "Heavyweights capped the Nifty. BEL, NTPC and Axis fell while Titan and HCLTech lifted."
+ ],
+ "alert_title": "Fed day is next",
+ "alert_text": "The FOMC decision lands at 04:30 IST Wednesday, forecast 4.25% from 4.00%. Lagarde speaks at 18:40 IST.",
+ "cta_headline": "Flat close, heavy flows. *Fed day is next*.",
+ "cta_sub": "Next bell is Wednesday 9 December. The FOMC decision lands before the open.",
+ "next_text": "Wednesday 9 December opens with the FOMC outcome already out. FII flow is the first thing to check.",
+ "caption_a": "FIIs pulled out Rs 10,230.39 Cr and the Nifty still ended up 0.05% at 25,935.35.\nDIIs bought Rs 14,879.4 Cr. Breadth ran 1,447 to 1,305.\nDurables rose 2.19%, realty 2.03%, media fell 0.98%.\nWatch: the FOMC decision at 04:30 IST Wednesday.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #FII #DII #NiftyAuto",
+ "caption_b": "Consumer durables jumped 2.19% on a day the Nifty rose just 0.05%.\nAutos added 1.02%. Private banks slipped 0.24%.\nIndia VIX eased to 14.43, a 20 session low.\nWatch: the FOMC outcome and Lagarde at 18:40 IST.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #Sensex #NiftyRealty #MarketWrap"
+}
