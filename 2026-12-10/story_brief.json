@@ -1,0 +1,35 @@
+{
+ "one_liner": "Nifty closed down 0.94% at 25,719.45.",
+ "mood": "risk-off",
+ "drivers": [
+  {
+   "emoji": "🚗",
+   "title": "Auto held up",
+   "detail": "Nearly flat, closed -0.08%.",
+   "stat": "Auto -0.08%"
+  },
+  {
+   "emoji": "🏛️",
+   "title": "PSU Bank held up",
+   "detail": "Nearly flat, closed -0.09%.",
+   "stat": "PSU Bank -0.09%"
+  },
+  {
+   "emoji": "📡",
+   "title": "Media lagged",
+   "detail": "Deepest loss, closed -1.91%.",
+   "stat": "Media -1.91%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Breadth stayed weak",
+   "detail": "870 advances versus 1,878 declines.",
+   "stat": "870 : 1,878"
+  }
+ ],
+ "flows_line": "FII and DII both bought",
+ "watch_next": "Support 25,000, resistance 26,000.",
+ "week_pct": 0.28,
+ "lesson_seeds": [],
+ "source": "deterministic"
+}
