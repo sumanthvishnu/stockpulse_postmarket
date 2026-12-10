@@ -1,0 +1,58 @@
+{
+ "headline": "Autos and PSU banks held while *IT and metals broke*",
+ "subline": "Reliance, JSW Steel and HCLTech lost 3% or more. Decliners led advancers 2 to 1.",
+ "hero_text": "Nifty closed at 25,719.45, down 0.94%. Autos and PSU banks barely moved while IT, metals and media sank.",
+ "why_head": "Why the Nifty slipped today",
+ "why": [
+  {
+   "emoji": "🚗",
+   "title": "Autos barely gave way",
+   "desc": "Auto closed nearly flat, with Maruti and M&M among the gainers.",
+   "badge": "Auto -0.08%"
+  },
+  {
+   "emoji": "🏛️",
+   "title": "PSU banks held the line",
+   "desc": "PSU Bank slipped under 0.1% while the wider Bank Nifty fell more.",
+   "badge": "PSU Bank -0.09%"
+  },
+  {
+   "emoji": "📺",
+   "title": "Media took the deepest cut",
+   "desc": "Media fell the most among the sectors, just ahead of IT and metals.",
+   "badge": "Media -1.91%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Decliners outran advancers",
+   "desc": "870 stocks rose and 1,878 fell across the market.",
+   "badge": "A/D 870:1,878"
+  }
+ ],
+ "sector_reasons": {
+  "Auto": "Maruti and M&M kept it near flat",
+  "PSU Bank": "Held a bid and barely moved",
+  "Pharma": "Slipped less than the index",
+  "Media": "Deepest loss of the six",
+  "IT": "Infosys and HCLTech dragged it lower",
+  "Metal": "JSW Steel and Hindalco led the slide"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "870 stocks advanced, 1,878 declined and 40 were unchanged. Only 13 of 50 Nifty names rose.",
+ "movers_note_gainers": "BEL led at 1.85%. No gainer here crossed 2%.",
+ "movers_note_losers": "Reliance fell 3.48%. JSW Steel and HCLTech also lost 3% or more.",
+ "watch_text": "Nifty support sits at 25,000 and resistance at 26,000, the heaviest put and call strikes. Max pain is 25,850.",
+ "lessons": [
+  "Breadth was the tell. About 2 stocks fell for every 1 that rose.",
+  "IT stayed well ahead on the five day view. It was still up 6.81% after today's drop.",
+  "Option writers leaned on calls. A PCR of 0.61 left more call than put open interest.",
+  "The damage was uneven. Autos and PSU banks stayed flat while IT, metals and media sank."
+ ],
+ "alert_title": "Next up",
+ "alert_text": "Fed's Waller speaks at 04:30 IST before Friday's open. UK GDP lands at 16:30 IST.",
+ "cta_headline": "Weak breadth, steady autos. *Next bell is Friday*.",
+ "cta_sub": "Friday 11 December is the next session. Levels to watch: 25,000 and 26,000.",
+ "next_text": "Friday 11 December follows a 0.94% fall. Watch 25,000 as support and 26,000 as resistance.",
+ "caption_a": "Autos and PSU banks barely moved while the Nifty fell 0.94% to 25,719.45.\nMedia lost 1.91%, IT 1.85%, metals 1.62%. Breadth ran 870 up to 1,878 down.\nWatch: support 25,000, resistance 26,000.\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyIT #NiftyMetal #StockMarket",
+ "caption_b": "FIIs and DIIs both bought, and the Nifty still fell.\nFII net cash was Rs 4,985.56 Cr, DII Rs 3,944.39 Cr. Reliance lost 3.48%.\nNifty PCR sat at 0.61 with max pain at 25,850.\nWatch: Friday's session, with 25,000 and 26,000 in focus.\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #FII #Reliance #MarketWrap"
+}
