@@ -1,0 +1,35 @@
+{
+ "one_liner": "Nifty closed up 0.79% at 25,921.80.",
+ "mood": "mixed",
+ "drivers": [
+  {
+   "emoji": "🚗",
+   "title": "Auto led",
+   "detail": "Led the session, closed +1.64%.",
+   "stat": "Auto +1.64%"
+  },
+  {
+   "emoji": "🏦",
+   "title": "Private Bank led",
+   "detail": "Firm beside the leader, +1.50%.",
+   "stat": "Private Bank +1.50%"
+  },
+  {
+   "emoji": "💻",
+   "title": "IT lagged",
+   "detail": "Deepest loss, closed -0.88%.",
+   "stat": "IT -0.88%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Breadth stayed weak",
+   "detail": "1,165 advances versus 1,589 declines.",
+   "stat": "1,165 : 1,589"
+  }
+ ],
+ "flows_line": "FII sold while DII bought",
+ "watch_next": "Support 25,000, resistance 27,000.",
+ "week_pct": 0.87,
+ "lesson_seeds": [],
+ "source": "deterministic"
+}
