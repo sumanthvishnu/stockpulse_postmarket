@@ -1,0 +1,58 @@
+{
+ "headline": "Nifty finished the week higher, but *smallcaps went the other way*",
+ "subline": "Nifty rose 0.87% on the week. Friday's lift came from autos and private banks.",
+ "hero_text": "Nifty gained 0.87% on the week. On Friday it rose 0.79% while Smallcap 100 fell 0.40% and decliners led.",
+ "why_head": "Why Friday split the tape",
+ "why": [
+  {
+   "emoji": "🚗",
+   "title": "Autos pulled the index up",
+   "desc": "TMPV, Bajaj Auto and M&M led, and autos stayed ahead on the week.",
+   "badge": "Auto +1.64%"
+  },
+  {
+   "emoji": "🏦",
+   "title": "Private banks backed the lift",
+   "desc": "Axis Bank led the lenders and Bank Nifty followed higher.",
+   "badge": "Pvt Bank +1.50%"
+  },
+  {
+   "emoji": "💻",
+   "title": "IT gave back ground",
+   "desc": "Infosys and HCLTech fell, yet IT still led the five day view.",
+   "badge": "IT 5D +3.85%"
+  },
+  {
+   "emoji": "📊",
+   "title": "More stocks fell than rose",
+   "desc": "Advancers trailed decliners across the wider market.",
+   "badge": "A/D 1,165:1,589"
+  }
+ ],
+ "sector_reasons": {
+  "IT": "Led the week despite a Friday dip on Infosys and HCLTech",
+  "Auto": "TMPV, Bajaj Auto and M&M carried the bid",
+  "PSU Bank": "Lenders stayed firm into the close",
+  "Media": "Weakest of the week with no rebound",
+  "Metal": "Slipped again as metal names stayed soft",
+  "Energy": "ONGC slid and held the group back"
+ },
+ "bonus_title": "THE SPLIT",
+ "bonus_text": "Autos and private banks led Friday. IT and metals fell the most. Smallcap 100 slipped while Nifty rose.",
+ "movers_note_gainers": "TMPV led. Bajaj Auto and Axis Bank joined, so autos and a lender shared the board.",
+ "movers_note_losers": "Dr Reddy's fell hardest. Infosys and HCLTech made it two IT names.",
+ "watch_text": "Nifty open interest set support near 25,000 and resistance near 27,000. Friday's close sat well inside that range.",
+ "lessons": [
+  "The index outran the market. Smallcap 100 fell while the Nifty rose.",
+  "The week's leader stumbled. IT fell on Friday as autos and private banks took over.",
+  "A firm frontline hid a weak tape. 34 of 50 Nifty names rose, but the wider market fell.",
+  "Fear edged up on a green day. India VIX rose even as the index gained."
+ ],
+ "alert_title": "Next up",
+ "alert_text": "The Nifty weekly expiry falls on Tuesday 15 December, one session after Monday's open.",
+ "cta_headline": "Nifty up, breadth down. *Bookmark this week's wrap*.",
+ "cta_sub": "Markets reopen Monday 14 December. Weekly expiry lands Tuesday.",
+ "next_text": "Monday 14 December opens the new week. The Nifty weekly expiry lands on Tuesday 15 December.",
+ "caption_a": "Nifty rose 0.87% this week, yet more stocks fell than rose on Friday.\nAdvances 1,165, declines 1,589. Smallcap 100 slipped 0.40%.\nAuto rose 1.64%, Private Bank 1.50%, IT fell 0.88%.\nWatch: Nifty OI shows support at 25,000 and resistance at 27,000.\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyAuto #NiftyIT #WeeklyWrap",
+ "caption_b": "IT led the week with a 3.85% gain, then fell on Friday.\nAuto added 2.67% on the week while Media lost 3.10%.\nFIIs sold 444.45 Cr, DIIs bought 1,272.32 Cr.\nWatch: the Nifty weekly expiry falls on Tuesday 15 December.\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #FII #NiftyIT #MarketWrap"
+}
