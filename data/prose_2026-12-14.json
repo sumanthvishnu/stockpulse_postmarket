@@ -1,0 +1,58 @@
+{
+ "headline": "Nifty stood still as *PSU banks lost 2.59%*",
+ "subline": "Realty and healthcare led. Decliners beat advancers nearly 2 to 1.",
+ "hero_text": "Nifty closed at 25,931.50, up just 0.04%. Realty and healthcare rose while PSU banks and a weak tape held the index in place.",
+ "why_head": "Why the index went nowhere",
+ "why": [
+  {
+   "emoji": "🏘️",
+   "title": "Realty rallied the most",
+   "desc": "Realty topped the sector board with a firm bid.",
+   "badge": "Realty +1.46%"
+  },
+  {
+   "emoji": "🩺",
+   "title": "Healthcare ran close behind",
+   "desc": "Pharma strength carried the group higher.",
+   "badge": "Healthcare +1.37%"
+  },
+  {
+   "emoji": "📉",
+   "title": "State lenders dragged the tape",
+   "desc": "PSU Bank was the worst sector of the session.",
+   "badge": "PSU Bank -2.59%"
+  },
+  {
+   "emoji": "⚖️",
+   "title": "Weak breadth capped the mood",
+   "desc": "Far more stocks fell than rose across the market.",
+   "badge": "967 : 1,793"
+  }
+ ],
+ "sector_reasons": {
+  "Realty": "Led the session as realty names caught a bid",
+  "Healthcare": "Pharma strength carried the group",
+  "Pharma": "Sun Pharma jumped 3.32% to lead the Nifty",
+  "PSU Bank": "Union Bank and PNB both fell over 4%",
+  "IT": "Infosys slipped 1.23% on heavy turnover",
+  "FMCG": "ITC fell 1.60% and weighed on the group"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "967 stocks rose and 1,793 fell. Inside the Nifty, 24 names rose and 26 fell, so the index went nowhere.",
+ "movers_note_gainers": "Sun Pharma led at 3.32%. Hindalco added 2.13% beside it.",
+ "movers_note_losers": "Trent fell 1.89%, with ITC and TMPV close behind. No loser passed 2%.",
+ "watch_text": "Nifty has support at 25,500 and resistance at 26,000. Tuesday is the weekly expiry day.",
+ "lessons": [
+  "Nifty names split almost evenly, 24 up and 26 down, so the index had no push either way.",
+  "One weak sector can offset a strong one. PSU banks sank while realty and healthcare rose.",
+  "Foreign money came back, but the buying did not reach the wider market.",
+  "Defensives lagged. FMCG and IT both slipped while pharma and healthcare led."
+ ],
+ "alert_title": "Next up",
+ "alert_text": "Tuesday 15 December brings the Nifty weekly expiry and US PPI data at 23:00 IST.",
+ "cta_headline": "A flat close, a split tape. *Save it for Tuesday*.",
+ "cta_sub": "Next bell is Tuesday 15 December, and it is expiry day.",
+ "next_text": "Tuesday 15 December is the Nifty weekly expiry. Levels in play are 25,500 and 26,000.",
+ "caption_a": "Nifty ended flat at 25,931.50, but PSU banks fell 2.59%.\nRealty rose 1.46% and healthcare 1.37%. Breadth ran 967 to 1,793.\nFIIs bought Rs 1,741.99 Cr and DIIs Rs 812.33 Cr.\nWatch: support 25,500, resistance 26,000 into Tuesday's expiry.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyRealty #NiftyPharma #PSUBank",
+ "caption_b": "Decliners beat advancers 1,793 to 967 on a day the Nifty barely moved.\nSun Pharma rose 3.32% to top the Nifty. IT fell 0.74%.\nNifty PCR sat at 0.746 with max pain at 25,900.\nWatch: Tuesday is the weekly expiry.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #SunPharma #MarketWrap #StockMarket"
+}
