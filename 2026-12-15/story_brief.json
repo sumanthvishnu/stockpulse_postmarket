@@ -1,0 +1,35 @@
+{
+ "one_liner": "Nifty closed down 0.12% at 25,900.60.",
+ "mood": "risk-off",
+ "drivers": [
+  {
+   "emoji": "💊",
+   "title": "Pharma led",
+   "detail": "Led the session, closed +1.22%.",
+   "stat": "Pharma +1.22%"
+  },
+  {
+   "emoji": "🏥",
+   "title": "Healthcare led",
+   "detail": "Firm beside the leader, +1.01%.",
+   "stat": "Healthcare +1.01%"
+  },
+  {
+   "emoji": "🛢️",
+   "title": "Oil & Gas lagged",
+   "detail": "Deepest loss, closed -1.26%.",
+   "stat": "Oil & Gas -1.26%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Breadth stayed weak",
+   "detail": "1,285 advances versus 1,470 declines.",
+   "stat": "1,285 : 1,470"
+  }
+ ],
+ "flows_line": "FII bought while DII sold",
+ "watch_next": "Support 25,900, resistance 25,950.",
+ "week_pct": -0.13,
+ "lesson_seeds": [],
+ "source": "deterministic"
+}
