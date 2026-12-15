@@ -1,0 +1,58 @@
+{
+ "headline": "FIIs bought while *DIIs sold* and the Nifty dipped",
+ "subline": "Pharma led and oil and gas lagged. Breadth stayed weak.",
+ "hero_text": "FIIs bought Rs 1,068.2 Cr in cash while DIIs sold Rs 2,475.95 Cr. The Nifty closed 0.12% lower at 25,900.60.",
+ "why_head": "Why the Nifty edged lower",
+ "why": [
+  {
+   "emoji": "💊",
+   "title": "Pharma led the tape",
+   "desc": "Nifty Pharma closed up 1.22%, the top sector of the day.",
+   "badge": "Pharma +1.22%"
+  },
+  {
+   "emoji": "🏥",
+   "title": "Healthcare rose with pharma",
+   "desc": "Nifty Healthcare gained 1.01%, firm beside the leader.",
+   "badge": "Healthcare +1.01%"
+  },
+  {
+   "emoji": "🛢️",
+   "title": "Oil and gas took the cut",
+   "desc": "Nifty Oil & Gas closed down 1.26% and pulled energy lower.",
+   "badge": "Oil & Gas -1.26%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Declines stayed ahead",
+   "desc": "1,470 stocks fell against 1,285 that rose.",
+   "badge": "1,285 : 1,470"
+  }
+ ],
+ "sector_reasons": {
+  "Pharma": "Led on a Sun Pharma jump",
+  "Healthcare": "Apollo Hospitals lifted the group",
+  "Auto": "Eicher Motors led the gainers",
+  "Oil & Gas": "GAIL fell 7.08% and weighed",
+  "Media": "Gave up ground as decliners led",
+  "Energy": "Oil and gas losses and Powergrid weighed"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "1,285 stocks advanced and 1,470 declined, with 48 unchanged. The advance decline ratio was 0.87.",
+ "movers_note_gainers": "Sun Pharma led at 2.59%. SBI Life and L&T also cleared 2%.",
+ "movers_note_losers": "Infosys led the slide. Powergrid, BSE and Adani Ports followed.",
+ "watch_text": "Nifty support sat at 25,900 and resistance at 25,950. Watch whether Wednesday's open clears that band.",
+ "lessons": [
+  "Health names held the index up. Pharma and healthcare rose while most other groups slipped.",
+  "Foreign and domestic flows split. One side added to cash equities while the other pulled back.",
+  "Cheaper crude did not lift oil and gas. Brent eased and the sector still ranked among the losers.",
+  "Breadth was weak but not lopsided. Declines led advances by a modest margin, so nothing broke."
+ ],
+ "alert_title": "US data after the close",
+ "alert_text": "US retail sales land at 23:00 IST on Wednesday, after the Indian session ends.",
+ "cta_headline": "FIIs added, DIIs trimmed. *Save it for Wednesday*.",
+ "cta_sub": "Next bell is Wednesday 16 December. Full wrap follows that evening.",
+ "next_text": "Wednesday 16 December opens with Nifty support at 25,900 and resistance at 25,950.",
+ "caption_a": "FIIs bought Rs 1,068.2 Cr in cash while DIIs sold Rs 2,475.95 Cr. The Nifty still closed 0.12% lower at 25,900.60.\n\nPharma rose 1.22%. Oil and Gas fell 1.26%. Breadth ran 1,285 advances to 1,470 declines.\n\nWatch: Nifty support at 25,900, resistance at 25,950.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyPharma #FII #DII",
+ "caption_b": "Pharma and healthcare rose while oil and gas fell. The Nifty ended 0.12% lower.\n\nIndia VIX eased 4.83% to 14.25. Nifty PCR sat at 0.81.\n\nWatch: US retail sales land at 23:00 IST on Wednesday.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyHealthcare #OilAndGas #MarketWrap"
+}
