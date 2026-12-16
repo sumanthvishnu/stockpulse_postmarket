@@ -1,0 +1,35 @@
+{
+ "one_liner": "Nifty closed down 0.90% at 25,666.70.",
+ "mood": "risk-off",
+ "drivers": [
+  {
+   "emoji": "🧴",
+   "title": "FMCG led",
+   "detail": "Led the session, closed +0.28%.",
+   "stat": "FMCG +0.28%"
+  },
+  {
+   "emoji": "🏭",
+   "title": "Metal led",
+   "detail": "Nearly flat, closed +0.06%.",
+   "stat": "Metal +0.06%"
+  },
+  {
+   "emoji": "🏛️",
+   "title": "PSU Bank lagged",
+   "detail": "Deepest loss, closed -3.75%.",
+   "stat": "PSU Bank -3.75%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Breadth stayed weak",
+   "detail": "789 advances versus 1,980 declines.",
+   "stat": "789 : 1,980"
+  }
+ ],
+ "flows_line": "FII bought while DII sold",
+ "watch_next": "Support 25,200, resistance 27,500.",
+ "week_pct": -1.14,
+ "lesson_seeds": [],
+ "source": "deterministic"
+}
