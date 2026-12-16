@@ -1,0 +1,58 @@
+{
+ "headline": "Foreign cash poured in. *PSU banks and IT* still broke the tape",
+ "subline": "FIIs bought and DIIs sold. Only 789 stocks rose against 1,980 that fell.",
+ "hero_text": "FIIs bought Rs 1,984.41 Cr in cash while DIIs sold Rs 426.36 Cr. The Nifty still closed down 0.90% at 25,666.70.",
+ "why_head": "Why the market slipped",
+ "why": [
+  {
+   "emoji": "🧴",
+   "title": "Defensive FMCG led the tape",
+   "desc": "FMCG led a thin green list, closing up 0.28 percent.",
+   "badge": "FMCG +0.28%"
+  },
+  {
+   "emoji": "🏭",
+   "title": "Metals barely edged higher",
+   "desc": "Tata Steel and JSW Steel rose, holding Nifty Metal just above flat.",
+   "badge": "Metal +0.06%"
+  },
+  {
+   "emoji": "🏦",
+   "title": "SBI led PSU banks lower",
+   "desc": "SBI fell 4.06 percent and Nifty PSU Bank lost 3.75 percent.",
+   "badge": "PSU Bank -3.75%"
+  },
+  {
+   "emoji": "🔻",
+   "title": "Falling stocks swamped risers",
+   "desc": "789 stocks advanced against 1,980 that declined across the market.",
+   "badge": "789 : 1,980"
+  }
+ ],
+ "sector_reasons": {
+  "FMCG": "Nestle's 2.03% gain led a defensive bid",
+  "Metal": "Tata Steel and JSW Steel held it green",
+  "Media": "Barely moved as the bid held",
+  "PSU Bank": "SBI fell 4.06% and led the rout",
+  "IT": "HCLTech, Infosys and TCS all slid",
+  "Oil & Gas": "Sold off even as Brent firmed"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "789 stocks rose and 1,980 fell. Only 13 of the 50 Nifty names ended higher.",
+ "movers_note_gainers": "Sun Pharma and Nestle both gained just over 2%. Tata Steel added 1.41%.",
+ "movers_note_losers": "HCLTech fell 4.37% and SBI 4.06%. Infosys also lost over 3%.",
+ "watch_text": "On Thursday, Nifty option open interest peaks at 25,200 puts and 27,500 calls. Max pain sits at 25,800.",
+ "lessons": [
+  "Foreign cash came in, but their index futures book net sold the same day.",
+  "IT and PSU banks did the damage. They outweighed quiet gains in FMCG and metals.",
+  "Midcaps and smallcaps fell less than the Nifty. The frontline took the heavier hit.",
+  "Fear stayed muted. VIX sat near the low end of its 21 session range."
+ ],
+ "alert_title": "Thursday's calendar",
+ "alert_text": "The Bank of England and ECB rate decisions land Thursday evening, after the Indian close.",
+ "cta_headline": "A weak tape, foreign cash in. *Save it for Thursday*.",
+ "cta_sub": "Next bell is Thursday 17 December. Full wrap follows that evening.",
+ "next_text": "Thursday 17 December is the next session. Nifty closed at 25,666.70, with option OI marking 25,200 and 27,500.",
+ "caption_a": "FIIs bought Rs 1,984.41 Cr of cash equities, yet the Nifty closed down 0.90% at 25,666.70.\nPSU Bank fell 3.75% and IT 2.71%. DIIs sold Rs 426.36 Cr.\nWatch: Nifty option OI marks 25,200 and 27,500 on Thursday.\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #FII #NiftyIT #PSUBank",
+ "caption_b": "Only 789 stocks rose while 1,980 fell on Wednesday.\nJust FMCG and Metal ended green. Sensex lost 1.10%, Bank Nifty 1.30%.\nIndia VIX closed at 14.58.\nWatch: BoE and ECB rate decisions land Thursday evening.\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #BankNifty #MarketBreadth #Sensex"
+}
