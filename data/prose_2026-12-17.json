@@ -1,0 +1,58 @@
+{
+ "headline": "Nifty barely moved as *pharma and IT cancelled out*",
+ "subline": "Drug stocks gained, software slid, and FIIs and DIIs both bought.",
+ "hero_text": "Nifty closed at 25,660.25, down 0.03%. Pharma's gain offset IT's slide, so the index went nowhere.",
+ "why_head": "Why the Nifty stood still",
+ "why": [
+  {
+   "emoji": "💊",
+   "title": "Drugmakers cushioned the index",
+   "desc": "Dr Reddy's rose 1.76%, helping pharma beat every other sector.",
+   "badge": "Pharma +1.37%"
+  },
+  {
+   "emoji": "⚕️",
+   "title": "Healthcare backed the cushion",
+   "desc": "Max Healthcare gained 1.85% beside the pharma bid.",
+   "badge": "Healthcare +1.27%"
+  },
+  {
+   "emoji": "🖥️",
+   "title": "Software heavyweights slipped",
+   "desc": "Infosys fell 2.89% and TCS 2.62%, the deepest cuts in the Nifty.",
+   "badge": "IT -2.10%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Breadth stayed weak",
+   "desc": "More names fell than rose.",
+   "badge": "1,334 : 1,430"
+  }
+ ],
+ "sector_reasons": {
+  "Pharma": "Dr Reddy's led the drug rally",
+  "Healthcare": "Max Healthcare rose with the group",
+  "Energy": "Held a steady bid through the session",
+  "IT": "Infosys and TCS led the slide",
+  "Metal": "Eased with no big name to hold it",
+  "Auto": "Drifted lower with no clear leader"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "1,334 stocks rose and 1,430 fell.",
+ "movers_note_gainers": "Trent led. ITC, Max Healthcare and Dr Reddy's followed.",
+ "movers_note_losers": "Three of the four losers were IT names, led by Infosys.",
+ "watch_text": "Support at 25,500 and resistance at 27,000 frame Friday's open.",
+ "lessons": [
+  "Smaller stocks beat the index. Midcap 50 and Smallcap 100 rose while the Nifty slipped.",
+  "FIIs and DIIs both added in cash, but IT weakness absorbed the lift.",
+  "Cash flows agreed. FII and DII both bought.",
+  "A third down session brought no fear. VIX closed at its 21 session low."
+ ],
+ "alert_title": "Friday's event: BOJ",
+ "alert_text": "The BOJ rate decision lands at 13:00 IST on Friday, with the press conference at 16:00.",
+ "cta_headline": "Pharma up, IT down. *Bookmark the Friday open*.",
+ "cta_sub": "Next bell is Friday 18 December. Full wrap that evening.",
+ "next_text": "Friday 18 December opens with the BOJ decision at 13:00 IST. Nifty option support sits at 25,500.",
+ "caption_a": "The Nifty ended flat at 25,660.25, but pharma and IT pulled in opposite directions.\nPharma +1.37%, IT -2.10%.\nFIIs added Rs 1,472.66 Cr in cash and DIIs Rs 1,350.49 Cr.\nWatch: option support at 25,500 on Friday.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyPharma #NiftyIT #FII",
+ "caption_b": "FIIs and DIIs both bought, and the Nifty still did not rise.\nCash flows: FII Rs 1,472.66 Cr, DII Rs 1,350.49 Cr. Breadth ran 1,334 to 1,430.\nWatch: the BOJ decision on Friday at 13:00 IST.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #Sensex #StockMarket #MarketWrap"
+}
