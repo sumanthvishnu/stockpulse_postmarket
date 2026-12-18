@@ -1,0 +1,58 @@
+{
+ "headline": "Nifty bounced Friday but *still lost the week*",
+ "subline": "Pharma won the week while IT and PSU banks slid, even after Friday's bounce.",
+ "hero_text": "Nifty lost 0.75% on the week, yet Friday closed up 0.27% as India VIX fell 5.44% to 13.39.",
+ "why_head": "Why the week ended mixed",
+ "why": [
+  {
+   "emoji": "🏛️",
+   "title": "State lenders led the bounce",
+   "desc": "Nifty PSU Bank closed 3.13% higher, the top sector on Friday.",
+   "badge": "PSU Bank +3.13%"
+  },
+  {
+   "emoji": "💊",
+   "title": "Pharma ran beside the leader",
+   "desc": "Nifty Pharma added 1.48% and is up 4.86% on the week.",
+   "badge": "Pharma wk +4.86%"
+  },
+  {
+   "emoji": "🏠",
+   "title": "Realty took the deepest cut",
+   "desc": "Nifty Realty fell 1.83%, the weakest group on Friday.",
+   "badge": "Realty -1.83%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Decliners edged out advancers",
+   "desc": "1,407 stocks fell against 1,358 that rose.",
+   "badge": "1,358 up, 1,407 down"
+  }
+ ],
+ "sector_reasons": {
+  "Pharma": "Led the week on Sun Pharma and Cipla",
+  "Healthcare": "Rode the same Sun Pharma and Cipla bid",
+  "Metal": "Flat week, a small Friday lift held it",
+  "IT": "Slid on the week, Tech Mahindra led Friday's rebound",
+  "PSU Bank": "SBI led Friday's jump after a weak week",
+  "Oil & Gas": "Lost ground all week, Friday's lift was partial"
+ },
+ "bonus_title": "FEAR CHECK",
+ "bonus_text": "Fear eased. India VIX fell 5.44% to 13.39, its lowest in 21 sessions, and is down 9.83% on the week.",
+ "movers_note_gainers": "BSE and Sun Pharma led the gainers.",
+ "movers_note_losers": "IndiGo fell 2.24%. Axis Bank and ICICI Bank slipped as private banks lagged state lenders.",
+ "watch_text": "Watch 25,000 support and 26,000 resistance into Monday. The Nifty weekly expiry lands Tuesday 22 December.",
+ "lessons": [
+  "A green Friday did not repair the week. The Nifty still ended the five sessions lower.",
+  "Leadership flipped on Friday. PSU banks and IT jumped after sitting among the week's losers.",
+  "Smaller stocks held up better. Smallcap 250 gained on the week while the Nifty slipped.",
+  "Fear fell faster than prices. VIX dropped through the week while the index lost ground."
+ ],
+ "alert_title": "F&O ban list",
+ "alert_text": "Five stocks sit in the F&O ban list for Monday, including SAIL and Ambuja Cements.",
+ "cta_headline": "Red week, green Friday. *Save it for Monday*.",
+ "cta_sub": "Weekend break first. Markets reopen Monday 21 December.",
+ "next_text": "Monday 21 December opens the new week. Nifty support at 25,000 and resistance at 26,000 frame the open.",
+ "caption_a": "Friday closed green, but the Nifty still lost 0.75% on the week.\nNifty ended at 25,728.55, up 0.27%. PSU Banks jumped 3.13%.\nIndia VIX fell 5.44% to 13.39. FIIs bought Rs 4,126.17 Cr in cash.\n\nWatch: 25,000 support and 26,000 resistance on Monday.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #PSUBank #FII #MarketWrap",
+ "caption_b": "Pharma won the week, up 4.86% while the Nifty fell 0.75%.\nIT lost 4.38% over five sessions, then bounced 1.35% on Friday.\nBreadth stayed thin: 1,358 advances against 1,407 declines.\n\nWatch: the Nifty weekly expiry on Tuesday 22 December.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyIT #NiftyPharma #Sensex"
+}
