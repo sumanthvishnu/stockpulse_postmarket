@@ -1,0 +1,58 @@
+{
+ "headline": "Foreign selling met *a wall of domestic buying*",
+ "subline": "Nifty fell 0.65% as FIIs sold and DIIs bought. Breadth stayed weak.",
+ "hero_text": "FIIs sold Rs 9,429.67 Cr in cash while DIIs bought Rs 7,654.64 Cr. Nifty closed down 0.65% at 25,562.55.",
+ "why_head": "Why the market slipped",
+ "why": [
+  {
+   "emoji": "💻",
+   "title": "IT edged up against the tape",
+   "desc": "Nifty IT closed up 0.15% while the index fell.",
+   "badge": "IT +0.15%"
+  },
+  {
+   "emoji": "🏗️",
+   "title": "Realty barely budged",
+   "desc": "Realty slipped only 0.07% while most sectors fell harder.",
+   "badge": "Realty -0.07%"
+  },
+  {
+   "emoji": "🏧",
+   "title": "PSU banks fell hardest",
+   "desc": "Nifty PSU Bank dropped 4.30%, the sharpest sector fall.",
+   "badge": "PSU Bank -4.30%"
+  },
+  {
+   "emoji": "⬇️",
+   "title": "Over 2 fallers for each riser",
+   "desc": "769 stocks advanced against 2,028 decliners.",
+   "badge": "769 : 2,028"
+  }
+ ],
+ "sector_reasons": {
+  "IT": "Infosys rose 1.47% to lead the green",
+  "Realty": "Held near flat while the tape slid",
+  "Media": "Gave up a little as breadth stayed thin",
+  "PSU Bank": "State lenders led the selloff",
+  "Metal": "Second deepest fall after PSU banks",
+  "Bank": "Pulled lower by the PSU lenders"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "769 stocks advanced and 2,028 declined, with 24 unchanged. Only 12 of the Nifty 50 closed higher.",
+ "movers_note_gainers": "Titan led at 1.70%. BEL, Infosys and Trent also rose over 1%.",
+ "movers_note_losers": "Adani Enterprises fell 5.03%. Dr Reddy's and Cipla both lost over 4%.",
+ "watch_text": "Nifty closed just above 25,500 support. Resistance sits at 26,000. Weekly expiry falls on Tuesday.",
+ "lessons": [
+  "The wider market fell harder. Midcap 100 lost about twice what the Nifty did.",
+  "Banks fell more than twice as hard as the index. Lenders set the tone.",
+  "Few names rose. Only 12 of the Nifty 50 advanced, so the index had little cushion.",
+  "Domestic funds absorbed the foreign exit, but the wider market still fell."
+ ],
+ "alert_title": "Expiry day on Tuesday",
+ "alert_text": "The Nifty weekly expiry lands on Tuesday. US consumer confidence is due at 00:30 IST.",
+ "cta_headline": "FIIs out, DIIs in. *Mark Tuesday's expiry*.",
+ "cta_sub": "Tuesday 22 December brings the weekly expiry. Full wrap that evening.",
+ "next_text": "Tuesday 22 December is weekly expiry. Nifty support sits at 25,500 and resistance at 26,000.",
+ "caption_a": "FIIs sold Rs 9,429.67 Cr of cash equities and DIIs took in Rs 7,654.64 Cr.\nNifty closed down 0.65% at 25,562.55. Breadth ran 769 to 2,028.\nPSU Bank fell 4.30% while IT held green at 0.15%.\nWatch: Nifty support at 25,500, resistance at 26,000. Weekly expiry is Tuesday.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #FII #PSUBank #MarketWrap",
+ "caption_b": "Only 12 of the Nifty 50 closed higher today.\nBank Nifty fell 1.57% to 62,906.95 and the Sensex slipped 0.58% to 83,165.62.\nIT was the one sector in the green.\nWatch: the Nifty weekly expiry falls on Tuesday.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #BankNifty #NiftyIT #Sensex"
+}
