@@ -1,0 +1,35 @@
+{
+ "one_liner": "Nifty closed down 0.65% at 25,562.55.",
+ "mood": "risk-off",
+ "drivers": [
+  {
+   "emoji": "💻",
+   "title": "IT led",
+   "detail": "Nearly flat, closed +0.15%.",
+   "stat": "IT +0.15%"
+  },
+  {
+   "emoji": "🏠",
+   "title": "Realty held up",
+   "detail": "Nearly flat, closed -0.07%.",
+   "stat": "Realty -0.07%"
+  },
+  {
+   "emoji": "🏛️",
+   "title": "PSU Bank lagged",
+   "detail": "Deepest loss, closed -4.30%.",
+   "stat": "PSU Bank -4.30%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Breadth stayed weak",
+   "detail": "769 advances versus 2,028 declines.",
+   "stat": "769 : 2,028"
+  }
+ ],
+ "flows_line": "FII sold while DII bought",
+ "watch_next": "Support 25,500, resistance 26,000.",
+ "week_pct": -1.42,
+ "lesson_seeds": [],
+ "source": "deterministic"
+}
