@@ -1,0 +1,58 @@
+{
+ "headline": "Nifty closed down on a *split in the flows*",
+ "subline": "FII sold while DII bought. Breadth stayed weak.",
+ "hero_text": "Nifty closed down 0.38% at 25,465.20. FII sold while DII bought.",
+ "why_head": "Why the market fell",
+ "why": [
+  {
+   "emoji": "💊",
+   "title": "Pharma led",
+   "desc": "Led the session, closed +0.75%.",
+   "badge": "Pharma +0.75%"
+  },
+  {
+   "emoji": "🏥",
+   "title": "Healthcare led",
+   "desc": "Firm beside the leader, +0.62%.",
+   "badge": "Healthcare +0.62%"
+  },
+  {
+   "emoji": "📡",
+   "title": "Media lagged",
+   "desc": "Deepest loss, closed -2.40%.",
+   "badge": "Media -2.40%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Breadth stayed weak",
+   "desc": "More names fell than rose.",
+   "badge": "683 : 2,108"
+  }
+ ],
+ "sector_reasons": {
+  "Pharma": "Led the session, closed +0.75%.",
+  "Healthcare": "Firm beside the leader, +0.62%.",
+  "Consumer Durables": "Firm beside the leader, +0.30%.",
+  "Media": "Deepest loss, closed -2.40%.",
+  "Financials": "Lagged the tape, closed -0.66%.",
+  "Infra": "Lagged the tape, closed -0.60%."
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "683 stocks rose and 2,108 fell.",
+ "movers_note_gainers": "Titan and JSW Steel led the gainers.",
+ "movers_note_losers": "Asian Paints and SBI Life led the losers.",
+ "watch_text": "Support at 25,400 and resistance at 25,450 frame Wednesday's open.",
+ "lessons": [
+  "Breadth was the tell. About 3 stocks fell for every 1 that rose.",
+  "The frontline and the broader market finished on the same side.",
+  "FII sold while DII bought. The cash tape was split.",
+  "One pocket lagged the rest. Media trailed while Pharma led."
+ ],
+ "alert_title": "Next up",
+ "alert_text": "Wednesday 23 December opens next. Nifty expiry lands Tuesday.",
+ "cta_headline": "A down day. *Save it for the open*.",
+ "cta_sub": "Full wrap every evening. Next bell is Wednesday.",
+ "next_text": "Next bell is Wednesday. Nifty expiry lands Tuesday.",
+ "caption_a": "Nifty closed down 0.38% at 25,465.20, while Pharma led and Media lagged.\n\nBreadth: 683 advances vs 2,108 declines.\n\nDaily wrap every evening @getstockpulse\n\nNot investment advice.\n\n#Nifty #IndianStockMarket #NiftyPharma #MarketWrap #Sensex",
+ "caption_b": "FII sold while DII bought.\n\nWatch Wednesday's open. Pharma led the sectors.\n\nDaily wrap every evening @getstockpulse\n\nNot investment advice.\n\n#Nifty #IndianStockMarket #BankNifty #MarketWrap #FII"
+}
