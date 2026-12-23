@@ -1,0 +1,58 @@
+{
+ "headline": "Realty and autos led while *IT dragged the tape*",
+ "subline": "Smallcaps ran ahead of the index. IT was the one big drag.",
+ "hero_text": "Nifty closed at its high of 25,526, up 0.24%. Realty and autos led while IT fell 1.28%.",
+ "why_head": "Why the market edged up",
+ "why": [
+  {
+   "emoji": "🏢",
+   "title": "Realty topped the board",
+   "desc": "Realty led the sector list with a steady bid.",
+   "badge": "Realty +1.02%"
+  },
+  {
+   "emoji": "🚗",
+   "title": "Autos ran close behind",
+   "desc": "Autos kept pace just behind the leader.",
+   "badge": "Auto +0.97%"
+  },
+  {
+   "emoji": "🧑‍💻",
+   "title": "IT gave back ground",
+   "desc": "Tech Mahindra and TCS pulled the sector lower.",
+   "badge": "IT -1.28%"
+  },
+  {
+   "emoji": "⚖️",
+   "title": "Advances outpaced declines",
+   "desc": "Risers outnumbered fallers across the market.",
+   "badge": "1,507 : 1,260"
+  }
+ ],
+ "sector_reasons": {
+  "Realty": "Led the board on a steady bid",
+  "Auto": "Ran just behind realty",
+  "PSU Bank": "Joined the leaders with a firm bid",
+  "IT": "Deepest loss on the Tech Mahindra and TCS drop",
+  "Consumer Durables": "Slipped mildly, the other soft pocket",
+  "Metal": "Barely moved, a flat bid held"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "1,507 stocks rose and 1,260 fell.",
+ "movers_note_gainers": "Cipla led the gainers. Eternal also rose over 3%.",
+ "movers_note_losers": "Tech Mahindra fell most. Max Health and Apollo Hospitals also slipped.",
+ "watch_text": "Nifty ended right on 25,500, where put OI is heaviest. Call OI peaks at 26,000.",
+ "lessons": [
+  "Breadth was modest for a high close. About 6 stocks rose for every 5 that fell.",
+  "Smallcaps outran the frontline. Smallcap 100 beat the Nifty by a wide gap.",
+  "Both flows were positive, but DIIs did most of the lifting. FII cash was barely in.",
+  "One sector held the index back. IT fell while realty and autos led."
+ ],
+ "alert_title": "Next up",
+ "alert_text": "Thursday brings BOJ Governor Ueda's speech at 10:35 IST. The weekly expiry follows on Tuesday 29 December.",
+ "cta_headline": "Autos and realty led. *Bookmark Thursday's open*.",
+ "cta_sub": "Full wrap every evening. Next bell is Thursday 24 December.",
+ "next_text": "Thursday 24 December is next. Open interest stacks at 25,500 puts and 26,000 calls.",
+ "caption_a": "Nifty closed at its day's high of 25,526, up 0.24%, even as IT fell 1.28%.\nRealty rose 1.02% and autos 0.97%. Advances beat declines 1,507 to 1,260.\nWatch: put OI at 25,500, call OI at 26,000.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyIT #NiftyRealty #NiftyAuto",
+ "caption_b": "FII and DII both bought.\n\nWatch Thursday's open. Realty led the sectors.\n\nDaily wrap every evening @getstockpulse\n\nNot investment advice.\n\n#Nifty #IndianStockMarket #BankNifty #MarketWrap #FII"
+}
