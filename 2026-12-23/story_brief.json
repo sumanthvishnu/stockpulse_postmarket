@@ -1,0 +1,35 @@
+{
+ "one_liner": "Nifty closed up 0.24% at 25,526.00.",
+ "mood": "risk-on",
+ "drivers": [
+  {
+   "emoji": "🏠",
+   "title": "Realty led",
+   "detail": "Led the session, closed +1.02%.",
+   "stat": "Realty +1.02%"
+  },
+  {
+   "emoji": "🚗",
+   "title": "Auto led",
+   "detail": "Firm beside the leader, +0.97%.",
+   "stat": "Auto +0.97%"
+  },
+  {
+   "emoji": "💻",
+   "title": "IT lagged",
+   "detail": "Deepest loss, closed -1.28%.",
+   "stat": "IT -1.28%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Breadth stayed positive",
+   "detail": "1,507 advances versus 1,260 declines.",
+   "stat": "1,507 : 1,260"
+  }
+ ],
+ "flows_line": "FII and DII both bought",
+ "watch_next": "Support 25,500, resistance 26,000.",
+ "week_pct": -0.55,
+ "lesson_seeds": [],
+ "source": "deterministic"
+}
