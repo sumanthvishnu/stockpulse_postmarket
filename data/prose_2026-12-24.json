@@ -1,0 +1,58 @@
+{
+ "headline": "Banks held firm while *IT and FMCG dragged*",
+ "subline": "Bank Nifty ended flat. Only 8 of the Nifty 50 stocks rose.",
+ "hero_text": "Nifty closed at 25,280.40, down 0.96%. FIIs sold Rs 1,855.15 Cr in cash while DIIs bought Rs 2,211.2 Cr.",
+ "why_head": "Why the Nifty fell",
+ "why": [
+  {
+   "emoji": "🏦",
+   "title": "Bank Nifty barely slipped",
+   "desc": "Lenders closed nearly flat and cushioned the index.",
+   "badge": "Bank -0.02%"
+  },
+  {
+   "emoji": "💳",
+   "title": "Private lenders stayed steady",
+   "desc": "Private Bank held close to flat through the session.",
+   "badge": "Private Bank -0.09%"
+  },
+  {
+   "emoji": "💻",
+   "title": "IT sank the most",
+   "desc": "Tech Mahindra fell 3.61% as IT took the deepest loss.",
+   "badge": "IT -2.38%"
+  },
+  {
+   "emoji": "📉",
+   "title": "Declines led by a wide margin",
+   "desc": "Only 8 of the Nifty 50 stocks advanced.",
+   "badge": "1,025 : 1,751"
+  }
+ ],
+ "sector_reasons": {
+  "Bank": "Held its ground and closed nearly flat",
+  "Private Bank": "Steady private lenders kept it flat",
+  "Metal": "Hindalco edged up against the tape",
+  "IT": "Tech Mahindra led the slide",
+  "FMCG": "HUL and ITC both slid",
+  "Realty": "Added to a week down 3.30%"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "1,025 stocks advanced and 1,751 declined. Only 8 of the Nifty 50 rose, while 42 fell.",
+ "movers_note_gainers": "Adani Enterprises led at 1.19%. Gains were thin across the group.",
+ "movers_note_losers": "Tech Mahindra fell most. HUL, BEL and Bharti Airtel followed.",
+ "watch_text": "Open interest puts support at 25,000 and resistance at 26,000 for Monday's session.",
+ "lessons": [
+  "Banks cushioned the index. Bank Nifty barely moved while IT and FMCG fell hard.",
+  "Defensives did not defend. FMCG fell almost as hard as IT.",
+  "The foreign exit showed in futures too. FII index futures sat net short.",
+  "Options leaned cautious. Call open interest outweighed puts, with PCR at 0.64."
+ ],
+ "alert_title": "Weekly expiry ahead",
+ "alert_text": "The Nifty weekly expiry falls on Tuesday 29 December. Max pain sits at 25,400.",
+ "cta_headline": "Banks flat, IT sank. *Long weekend first*.",
+ "cta_sub": "Markets are shut Friday. The next bell rings Monday 28 December.",
+ "next_text": "Monday 28 December reopens after a long weekend. Support 25,000, resistance 26,000.",
+ "caption_a": "Bank Nifty ended flat while the Nifty lost 0.96% to 25,280.40.\n\nIT fell 2.38% and FMCG 2.09%. Only 8 of the Nifty 50 rose.\nFear eased. India VIX closed at 12.66.\n\nWatch: support 25,000, resistance 26,000 into Monday.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n\n#Nifty #IndianStockMarket #BankNifty #NiftyIT #FMCG",
+ "caption_b": "Foreign money left, domestic money stayed. FIIs sold Rs 1,855.15 Cr, DIIs bought Rs 2,211.2 Cr.\n\nBreadth stayed weak at 1,025 advances to 1,751 declines.\nNifty PCR sits at 0.64.\n\nWatch: the Nifty weekly expiry falls on Tuesday 29 December.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n\n#Nifty #IndianStockMarket #FII #DII #MarketWrap"
+}
