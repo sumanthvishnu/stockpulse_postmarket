@@ -1,0 +1,35 @@
+{
+ "one_liner": "Nifty closed down 0.96% at 25,280.40.",
+ "mood": "risk-off",
+ "drivers": [
+  {
+   "emoji": "🏦",
+   "title": "Bank held up",
+   "detail": "Nearly flat, closed -0.02%.",
+   "stat": "Bank -0.02%"
+  },
+  {
+   "emoji": "🏦",
+   "title": "Private Bank held up",
+   "detail": "Nearly flat, closed -0.09%.",
+   "stat": "Private Bank -0.09%"
+  },
+  {
+   "emoji": "💻",
+   "title": "IT lagged",
+   "detail": "Deepest loss, closed -2.38%.",
+   "stat": "IT -2.38%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Breadth stayed weak",
+   "detail": "1,025 advances versus 1,751 declines.",
+   "stat": "1,025 : 1,751"
+  }
+ ],
+ "flows_line": "FII sold while DII bought",
+ "watch_next": "Support 25,000, resistance 26,000.",
+ "week_pct": -1.48,
+ "lesson_seeds": [],
+ "source": "deterministic"
+}
