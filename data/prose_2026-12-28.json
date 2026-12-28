@@ -1,0 +1,58 @@
+{
+ "headline": "Nifty rose while *most stocks fell*",
+ "subline": "FIIs bought, DIIs sold. Smallcaps slipped with the broad market.",
+ "hero_text": "FIIs bought Rs 1,297.94 Cr as DIIs sold Rs 441.85 Cr. Nifty closed up at 25,390.65.",
+ "why_head": "Why the tape split",
+ "why": [
+  {
+   "emoji": "💻",
+   "title": "IT carried the index",
+   "desc": "Nifty IT topped every sector with a firm close.",
+   "badge": "IT +0.92%"
+  },
+  {
+   "emoji": "🏘️",
+   "title": "Realty kept pace with IT",
+   "desc": "Realty closed just behind the leader.",
+   "badge": "Realty +0.91%"
+  },
+  {
+   "emoji": "📺",
+   "title": "Media slid the furthest",
+   "desc": "Nifty Media was the weakest sector on the day.",
+   "badge": "Media -1.37%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Most stocks missed the rally",
+   "desc": "The index gained while 1,762 stocks fell and 1,030 rose.",
+   "badge": "1,030 : 1,762"
+  }
+ ],
+ "sector_reasons": {
+  "IT": "Tech Mahindra's gain led the tech bid",
+  "Realty": "Held a bid close to IT",
+  "Bank": "Private lenders and PSU banks both firmed",
+  "Media": "Slid the most while the tape rose",
+  "Metal": "Edged lower against a rising index",
+  "Pharma": "Dr Reddy's gain kept the sector positive"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "1,030 stocks rose and 1,762 fell. Inside the Nifty 50, 37 rose and 11 fell.",
+ "movers_note_gainers": "Max Health and Dr Reddy's led, both up over 2%.",
+ "movers_note_losers": "Tata Consumer fell most. Losses stayed mild across the group.",
+ "watch_text": "Open interest framed support at 25,000 and resistance at 26,000. Weekly expiry falls on Tuesday.",
+ "lessons": [
+  "Large caps and the rest parted ways. 37 of the Nifty 50 rose, yet declines led overall.",
+  "Smallcaps lagged a rising index. Smallcap 250 and Microcap 250 both closed lower.",
+  "Fear did not fade with the index. India VIX ticked higher on a green close.",
+  "Open interest framed a range. Puts stacked at 25,000 and calls at 26,000 into expiry."
+ ],
+ "alert_title": "Expiry day ahead",
+ "alert_text": "The Nifty and Bank Nifty weekly expiry falls on Tuesday 29 December.",
+ "cta_headline": "Index up, most stocks down. *Save it for Tuesday*.",
+ "cta_sub": "Full wrap every evening. Next bell is Tuesday.",
+ "next_text": "Tuesday 29 December brings weekly expiry. Nifty max pain sits near 25,350.",
+ "caption_a": "Nifty rose 0.44% to 25,390.65, yet 1,762 stocks fell against 1,030 that rose.\n\nIT led at 0.92%, media lagged at 1.37% down. FIIs bought Rs 1,297.94 Cr while DIIs sold Rs 441.85 Cr.\n\nWatch: support 25,000, resistance 26,000 into Tuesday's weekly expiry.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n\n#Nifty #IndianStockMarket #NiftyIT #FII #StockMarket",
+ "caption_b": "FII bought while DII sold.\n\nWatch Tuesday's open. IT led the sectors.\n\nDaily wrap every evening @getstockpulse\n\nNot investment advice.\n\n#Nifty #IndianStockMarket #BankNifty #MarketWrap #FII"
+}
