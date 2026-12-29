@@ -1,0 +1,58 @@
+{
+ "headline": "Foreign money came in. *The market still fell*.",
+ "subline": "FIIs bought and DIIs sold. Pharma held up while PSU banks fell hardest.",
+ "hero_text": "FIIs bought Rs 4,731 Cr while DIIs sold Rs 2,094 Cr, yet the Nifty closed down 0.46% at 25,274.85.",
+ "why_head": "Why the market slipped",
+ "why": [
+  {
+   "emoji": "💊",
+   "title": "Pharma bucked the red tape",
+   "desc": "Nifty Pharma closed higher while the index slipped.",
+   "badge": "Pharma +0.54%"
+  },
+  {
+   "emoji": "🩺",
+   "title": "Healthcare rose beside pharma",
+   "desc": "Nifty Healthcare added gains as most sectors fell.",
+   "badge": "Healthcare +0.38%"
+  },
+  {
+   "emoji": "🏛️",
+   "title": "State lenders sank deepest",
+   "desc": "Deepest loss on the scorecard, closed 1.49% lower.",
+   "badge": "PSU Bank -1.49%"
+  },
+  {
+   "emoji": "🔻",
+   "title": "Falling stocks swamped risers",
+   "desc": "991 stocks rose while 1,791 fell across the exchange.",
+   "badge": "991 up, 1,791 down"
+  }
+ ],
+ "sector_reasons": {
+  "Pharma": "Sun Pharma led the bid",
+  "Healthcare": "Moved with pharma and held a bid",
+  "Auto": "Bajaj Auto's gain offset the rest",
+  "PSU Bank": "SBI fell 1.52% and dragged the group",
+  "Media": "Sold off across most of the group",
+  "Realty": "Slipped as India's 10 year yield rose"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "991 stocks advanced and 1,791 declined. Only 14 of the Nifty 50 rose, so the index had little cushion.",
+ "movers_note_gainers": "Trent led at 1.65%. Bajaj Auto, Sun Pharma and JSW Steel followed.",
+ "movers_note_losers": "BEL fell 3.33%, the steepest drop. Tata Consumer, Hindalco and Cipla followed.",
+ "watch_text": "Wednesday: open interest marked support at 25,150 and resistance at 25,200. The close held above both.",
+ "lessons": [
+  "Foreign buying did not lift the index. Domestic funds sold into the same session.",
+  "Pharma and healthcare were the only major sectors in green on a red board.",
+  "Smallcaps held up better than the frontline. Smallcap 250 lost less than the Nifty.",
+  "Fear rose only a little. India VIX stayed near the bottom of its one month range."
+ ],
+ "alert_title": "Next up",
+ "alert_text": "FOMC meeting minutes are due at 04:30 IST on Wednesday, before the Indian open.",
+ "cta_headline": "FIIs bought, stocks fell. *Mark Wednesday's open*.",
+ "cta_sub": "The FOMC minutes arrive before Wednesday's bell. Wrap lands that evening.",
+ "next_text": "Wednesday 30 December follows a soft close. FOMC minutes land at 04:30 IST before the open.",
+ "caption_a": "FIIs bought Rs 4,731 Cr but the Nifty still fell 0.46% to 25,274.85.\n\nDIIs sold Rs 2,094 Cr. Breadth ran 991 up to 1,791 down.\nPharma rose 0.54% while PSU Bank fell 1.49%.\n\nWatch: support 25,150, resistance 25,200 into Wednesday.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyPharma #FII #Sensex",
+ "caption_b": "Only 14 of the Nifty 50 rose on Tuesday.\n\nBEL fell 3.33% and Bank Nifty slipped 0.86%. India VIX rose 1.18% to 13.1.\nPharma and healthcare were the pockets in green.\n\nWatch: FOMC minutes land at 04:30 IST on Wednesday.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #BankNifty #NiftyPharma #MarketWrap"
+}
