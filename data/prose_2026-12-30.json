@@ -1,0 +1,58 @@
+{
+ "headline": "Nifty slipped while *the broader market sank harder*",
+ "subline": "Midcaps and smallcaps led. Breadth stayed with the move.",
+ "hero_text": "Nifty closed down 0.78% at 25,078.65. Smallcaps finished weaker still.",
+ "why_head": "Why the market slipped",
+ "why": [
+  {
+   "emoji": "🛢️",
+   "title": "Oil and gas led a red board",
+   "desc": "The top sector of the day, though the gain was only 0.26%.",
+   "badge": "Oil & Gas +0.26%"
+  },
+  {
+   "emoji": "🏠",
+   "title": "Realty stayed barely green",
+   "desc": "A near flat close still ranked second on a weak tape.",
+   "badge": "Realty +0.04%"
+  },
+  {
+   "emoji": "🏭",
+   "title": "Metals took the deepest cut",
+   "desc": "Nifty Metal closed 2.24% lower, with Hindalco down 2.96%.",
+   "badge": "Metal -2.24%"
+  },
+  {
+   "emoji": "⬇️",
+   "title": "Losers beat winners 4 to 1",
+   "desc": "Declines swamped advances across the full market.",
+   "badge": "520 : 2,278"
+  }
+ ],
+ "sector_reasons": {
+  "Oil & Gas": "Led the board on a firm bid",
+  "Realty": "Held flat while most sectors fell",
+  "IT": "Barely moved, flat on the day",
+  "Metal": "Hindalco led the metal slide",
+  "Consumer Durables": "Fell in step with FMCG",
+  "FMCG": "Tata Consumer dragged the group"
+ },
+ "bonus_title": "THE FLOWS",
+ "bonus_text": "FII sold while DII bought.",
+ "movers_note_gainers": "Power Grid and UltraTech led. Bajaj Finance and Grasim also rose over 2%.",
+ "movers_note_losers": "BSE fell 6.3%, the steepest drop. Shriram Finance, Tata Consumer and Hindalco followed.",
+ "watch_text": "On Thursday, option open interest frames 24,000 to 25,500. PCR at 0.53 leans cautious.",
+ "lessons": [
+  "The rest of the market fell harder. Smallcap 100 lost more than twice what the Nifty did.",
+  "The frontline held up. Smallcaps finished behind Nifty.",
+  "The 52 week tape showed stress. 353 stocks hit new lows against 36 new highs.",
+  "Cheaper crude met a firm oil and gas group. Brent fell 4.9% while the sector edged up."
+ ],
+ "alert_title": "Year end session",
+ "alert_text": "Thursday 31 December is the last session of 2026. The next Nifty expiry is on 5 January.",
+ "cta_headline": "Most stocks fell. *Mark the year end bell*.",
+ "cta_sub": "Thursday 31 December is the last session of 2026. Wrap lands that evening.",
+ "next_text": "Thursday 31 December closes the year. Watch 24,000 support and 25,500 resistance on the Nifty.",
+ "caption_a": "Nifty closed down 0.78% at 25,078.65, while Oil & Gas led and Metal lagged.\n\nBreadth: 520 advances vs 2,278 declines.\n\nDaily wrap every evening @getstockpulse\n\nNot investment advice.\n\n#Nifty #IndianStockMarket #NiftyOilGas #MarketWrap #Sensex",
+ "caption_b": "Oil and gas edged up 0.26% while metals fell 2.24% on a red board.\n353 stocks hit 52 week lows against just 36 highs.\nBrent dropped 4.9% to 84.99 overnight.\nWatch: Thursday 31 December is the last session of 2026.\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #MarketWrap #NiftyFMCG #Sensex"
+}
