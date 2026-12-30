@@ -1,0 +1,35 @@
+{
+ "one_liner": "Nifty closed down 0.78% at 25,078.65.",
+ "mood": "risk-off",
+ "drivers": [
+  {
+   "emoji": "🛢️",
+   "title": "Oil & Gas led",
+   "detail": "Led the session, closed +0.26%.",
+   "stat": "Oil & Gas +0.26%"
+  },
+  {
+   "emoji": "🏠",
+   "title": "Realty led",
+   "detail": "Nearly flat, closed +0.04%.",
+   "stat": "Realty +0.04%"
+  },
+  {
+   "emoji": "🏭",
+   "title": "Metal lagged",
+   "detail": "Deepest loss, closed -2.24%.",
+   "stat": "Metal -2.24%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Breadth stayed weak",
+   "detail": "520 advances versus 2,278 declines.",
+   "stat": "520 : 2,278"
+  }
+ ],
+ "flows_line": "FII sold while DII bought",
+ "watch_next": "Support 24,000, resistance 25,500.",
+ "week_pct": -1.52,
+ "lesson_seeds": [],
+ "source": "deterministic"
+}
