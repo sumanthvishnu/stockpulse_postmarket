@@ -1,0 +1,58 @@
+{
+ "headline": "The year's last bell rang *green, but the week stayed red*",
+ "subline": "Metals and realty led a broad rally. Pharma took the deepest loss.",
+ "hero_text": "Nifty closed 2026's last session up 0.92% at 25,309.90, with gainers outnumbering losers about 2 to 1.",
+ "why_head": "Why the market rose",
+ "why": [
+  {
+   "emoji": "🏭",
+   "title": "Metals led the rally",
+   "desc": "Hindalco gained 3.87% as the group topped every sector.",
+   "badge": "Metal +2.15%"
+  },
+  {
+   "emoji": "🏗️",
+   "title": "Realty ran right behind",
+   "desc": "Nifty Realty closed just shy of the metals pack.",
+   "badge": "Realty +1.98%"
+  },
+  {
+   "emoji": "💊",
+   "title": "Pharma took the deepest loss",
+   "desc": "Sun Pharma fell 3.18% and weighed on the group.",
+   "badge": "Pharma -1.05%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Breadth backed the move",
+   "desc": "1,892 stocks rose against 917 that fell.",
+   "badge": "A/D 2.06"
+  }
+ ],
+ "sector_reasons": {
+  "Metal": "Led the board on a Hindalco surge",
+  "Realty": "Held a firm bid beside metals",
+  "Auto": "Bajaj Auto ran up over 4%",
+  "Pharma": "Sun Pharma slid and weighed on the group",
+  "Healthcare": "Dragged lower by the pharma weight",
+  "Consumer Durables": "Titan's fall kept the group in red"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "1,892 stocks advanced and 917 declined. Inside the Nifty 50, 36 rose and 14 fell.",
+ "movers_note_gainers": "BSE led at 4.64%. Bajaj Auto, Hindalco and TCS followed.",
+ "movers_note_losers": "UltraTech fell 3.38%, the steepest drop. Sun Pharma and Grasim followed.",
+ "watch_text": "Puts crowded at 24,000 and calls at 26,500. Max pain sat at 25,250 ahead of Friday.",
+ "lessons": [
+  "A strong day did not erase the week. Nifty still ended the five sessions lower.",
+  "Defensives flipped. Pharma and healthcare fell while metals and realty led.",
+  "Momentum lagged a broad rally. Nifty Alpha 50 fell while the Nifty rose.",
+  "India rose against a weak US tape. The S&P 500 and Nasdaq were both lower in the evening."
+ ],
+ "alert_title": "New Year session",
+ "alert_text": "Friday 1 January opens 2027. No high impact event is listed. SAIL stays in the F&O ban.",
+ "cta_headline": "A broad year end rally. *Mark the New Year open*.",
+ "cta_sub": "Full wrap every evening. Next bell is Friday 1 January.",
+ "next_text": "Friday 1 January 2027 is the first session of the new year. The Nifty weekly expiry lands Tuesday 5 January.",
+ "caption_a": "Nifty rose 0.92% on the last day of 2026 and still ended the week 0.85% lower.\nClose: 25,309.90. Breadth ran 1,892 to 917.\nMetal led at 2.15%, pharma fell 1.05%.\nWatch: Nifty puts stacked at 24,000, calls at 26,500.\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyMetal #NiftyRealty #MarketWrap",
+ "caption_b": "Metal up 2.15%, realty up 1.98%, pharma down 1.05%. A split board with a green close.\nFIIs put in Rs 1,492.62 Cr and DIIs Rs 1,282.5 Cr on cash.\nNifty PCR sat at 0.77, max pain at 25,250.\nWatch: Friday 1 January opens the new year.\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyPharma #FII #StockMarket"
+}
