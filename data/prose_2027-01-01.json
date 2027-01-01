@@ -1,0 +1,58 @@
+{
+ "headline": "Nifty ended the week *flat, but breadth won Friday*",
+ "subline": "Nifty lost 0.02% on the week. Advances beat declines 1,810 to 995.",
+ "hero_text": "Nifty closed the week at 25,275.50, down 0.02%. Friday's 0.14% slip came with advances well ahead of declines.",
+ "why_head": "Why the week ended flat",
+ "why": [
+  {
+   "emoji": "🚗",
+   "title": "Eicher lifted the autos",
+   "desc": "Nifty Auto closed 0.51% higher as Eicher Motors jumped 4.25%.",
+   "badge": "Auto +1.26% week"
+  },
+  {
+   "emoji": "🧴",
+   "title": "FMCG stayed firm",
+   "desc": "Nestle India rose 2.04% and the FMCG group closed 0.40% higher.",
+   "badge": "FMCG +0.40%"
+  },
+  {
+   "emoji": "🏢",
+   "title": "Realty gave back ground",
+   "desc": "Realty fell 0.97% on Friday, despite a 1.06% weekly gain.",
+   "badge": "Realty -0.97%"
+  },
+  {
+   "emoji": "⚖️",
+   "title": "Breadth outran the index",
+   "desc": "1,810 stocks rose against 995 that fell across the market.",
+   "badge": "1,810 : 995"
+  }
+ ],
+ "sector_reasons": {
+  "Auto": "Led the week as Eicher jumped Friday",
+  "Realty": "Week gain held despite Friday's slide",
+  "IT": "Week gain survived a Friday pullback",
+  "Media": "Kept sliding through the whole week",
+  "Consumer Durables": "Week loss despite a flat Friday",
+  "PSU Bank": "State lenders slid again on Friday"
+ },
+ "bonus_title": "BREADTH CHECK",
+ "bonus_text": "1,810 stocks advanced and 995 declined. Inside the Nifty 50, 28 fell and 21 rose.",
+ "movers_note_gainers": "Eicher Motors led at 4.25%. Nestle India, Axis Bank and Trent followed.",
+ "movers_note_losers": "SBI Life led the losers at 2.74%. Adani Ports, Cipla and IndiGo trailed.",
+ "watch_text": "Open interest marks 25,000 as support and 26,500 as resistance. Monday is the first session of the new week.",
+ "lessons": [
+  "Breadth beat the index. Advances led overall, yet the Nifty 50 had more decliners than gainers.",
+  "A weekly winner can lose a day. Realty gained on the week but was Friday's weakest sector.",
+  "One stock can lift a group. Eicher Motors carried autos to the top of the week.",
+  "Neither big buyer showed up in cash. FIIs and DIIs both sold, yet advances still won."
+ ],
+ "alert_title": "Expiry ahead",
+ "alert_text": "The Nifty weekly expiry falls on Tuesday 5 January, one session after Monday's open.",
+ "cta_headline": "A flat week, a broad Friday. *Save it for Monday*.",
+ "cta_sub": "Next bell is Monday 4 January. The wrap lands that evening.",
+ "next_text": "Monday 4 January opens the week. The Nifty weekly expiry lands on Tuesday 5 January.",
+ "caption_a": "Nifty lost just 0.02% this week, but Friday's tape had a twist.\nThe index slipped 0.14% to 25,275.50 while 1,810 stocks rose against 995 that fell.\nEicher Motors jumped 4.25% and carried autos.\nWatch: open interest puts support at 25,000 and resistance at 26,500.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyAuto #WeeklyWrap #Sensex",
+ "caption_b": "Realty gained 1.06% on the week, then fell 0.97% on Friday.\nAuto led the week at 1.26%. Media sank 3.25%.\nFIIs and DIIs both sold in cash, yet breadth stayed positive.\nWatch: the Nifty weekly expiry falls on Tuesday 5 January.\n\nDaily wrap every evening @getstockpulse\nNot investment advice.\n#Nifty #IndianStockMarket #NiftyRealty #MarketWrap #StockMarket"
+}
