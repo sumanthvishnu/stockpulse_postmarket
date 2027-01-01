@@ -1,0 +1,35 @@
+{
+ "one_liner": "Nifty closed down 0.14% at 25,275.50.",
+ "mood": "mixed",
+ "drivers": [
+  {
+   "emoji": "🚗",
+   "title": "Auto led",
+   "detail": "Led the session, closed +0.51%.",
+   "stat": "Auto +0.51%"
+  },
+  {
+   "emoji": "🧴",
+   "title": "FMCG led",
+   "detail": "Firm beside the leader, +0.40%.",
+   "stat": "FMCG +0.40%"
+  },
+  {
+   "emoji": "🏠",
+   "title": "Realty lagged",
+   "detail": "Deepest loss, closed -0.97%.",
+   "stat": "Realty -0.97%"
+  },
+  {
+   "emoji": "📊",
+   "title": "Breadth stayed positive",
+   "detail": "1,810 advances versus 995 declines.",
+   "stat": "1,810 : 995"
+  }
+ ],
+ "flows_line": "FII and DII both sold",
+ "watch_next": "Support 25,000, resistance 26,500.",
+ "week_pct": -0.02,
+ "lesson_seeds": [],
+ "source": "deterministic"
+}
